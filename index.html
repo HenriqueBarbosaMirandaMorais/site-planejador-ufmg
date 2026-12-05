@@ -399,6 +399,7 @@
       <input type="text" id="searchInput" placeholder="Código, nome ou professor (ex: ELE034, Sociológica, Victor)..." />
 
       <div class="filters">
+        <label><input type="checkbox" id="onlyFitsSchedule" /> Apenas as que cabem na grade atual</label>
         <label><input type="checkbox" id="hideZeroVagas" checked /> Ocultar 0 vagas</label>
         <label><input type="checkbox" id="hidePos" checked /> Ocultar Pós (ENG030)</label>
       </div>
@@ -698,7 +699,7 @@ function getInfoCurricular(codigo, titulo = "") {
       ehHumanas,
       semestre: null,
       label: ehHumanas ? "Optativa • Humanas (120h)" : "Optativa no percurso",
-      tagHtml: `<span class="tag tag-op">Optativa</span>${ehHumanas ? `<span class="tag tag-hum">Humanas</span>` : ""}`
+      tagHtml: `<span class="tag tag-op">Optativa</span>${ehHumanidades ? `<span class="tag tag-hum">Humanas</span>` : ""}`
     };
   }
   if (ehHumanas) {
@@ -795,11 +796,59 @@ document.getElementById("percursoSelect").addEventListener("change", (e) => {
   if (gradesGeradas.length) renderGradeAtual();
 });
 
+function obterSlotsOcupadosGradeAtual() {
+  if (gradesGeradas.length && gradesGeradas[gradeAtualIdx]) {
+    return gradesGeradas[gradeAtualIdx].turmas.flatMap(t => t.slotsMin || []);
+  }
+  const slots = [];
+  Object.keys(selecionadas).forEach(cod => {
+    const d = obterDisciplinaCompleta(cod);
+    if (!d) return;
+    const cfg = selecionadas[cod];
+    if (cfg.fixoTeo && cfg.fixoTeo !== "ALL") {
+      const t = d.teoricas.find(x => x.id === cfg.fixoTeo);
+      if (t) slots.push(...(t.slotsMin || []));
+    }
+    if (cfg.fixoPra && cfg.fixoPra !== "ALL") {
+      const p = d.praticas.find(x => x.id === cfg.fixoPra);
+      if (p) slots.push(...(p.slotsMin || []));
+    }
+  });
+  return slots;
+}
+
+function disciplinaCabeNaGrade(codigo, slotsOcupados) {
+  if (selecionadas[codigo]) return false;
+  if (!slotsOcupados.length) return true;
+  const d = obterDisciplinaCompleta(codigo);
+  if (!d) return false;
+
+  const teos = d.teoricas.length ? d.teoricas : [null];
+  const pras = d.praticas.length ? d.praticas : [null];
+
+  for (const t of teos) {
+    for (const p of pras) {
+      if (!t && !p) continue;
+      if (t && p && temConflito(t.slotsMin || [], p.slotsMin || [])) continue;
+      const comboSlots = [
+        ...(t ? (t.slotsMin || []) : []),
+        ...(p ? (p.slotsMin || []) : [])
+      ];
+      if (!temConflito(slotsOcupados, comboSlots)) {
+        return true;
+      }
+    }
+  }
+  return false;
+}
+
 function reconstruirCatalogo() {
+  const onlyFits = document.getElementById("onlyFitsSchedule").checked;
   const hideZero = document.getElementById("hideZeroVagas").checked;
   const hidePos = document.getElementById("hidePos").checked;
   const natFilter = document.getElementById("naturezaFilter").value;
   const semFilter = document.getElementById("semestreFilter").value;
+  const slotsOcupados = onlyFits ? obterSlotsOcupadosGradeAtual() : [];
 
   disciplinasMap = {};
 
@@ -818,6 +867,8 @@ function reconstruirCatalogo() {
     if (semFilter !== "TODOS") {
       if (infoCurr.tipo !== "OBRIGATORIA" || String(infoCurr.semestre) !== semFilter) return;
     }
+
+    if (onlyFits && !disciplinaCabeNaGrade(t.codigo, slotsOcupados)) return;
 
     if (!disciplinasMap[t.codigo]) {
       disciplinasMap[t.codigo] = {
@@ -855,7 +906,7 @@ function reconstruirCatalogo() {
   renderListaBusca();
 }
 
-["searchInput", "hideZeroVagas", "hidePos", "naturezaFilter", "semestreFilter"].forEach(id => {
+["searchInput", "onlyFitsSchedule", "hideZeroVagas", "hidePos", "naturezaFilter", "semestreFilter"].forEach(id => {
   document.getElementById(id).addEventListener("input", reconstruirCatalogo);
 });
 
@@ -1289,6 +1340,9 @@ function renderGradeAtual() {
     counter.textContent = "Nenhuma grade gerada";
     stats.textContent = "Ajuste suas opções à esquerda.";
     renderTabelaVazia();
+    if (document.getElementById("onlyFitsSchedule")?.checked) {
+      reconstruirCatalogo();
+    }
     return;
   }
 
@@ -1371,6 +1425,10 @@ function renderGradeAtual() {
 
     tbody.appendChild(tr);
   });
+
+  if (document.getElementById("onlyFitsSchedule")?.checked) {
+    reconstruirCatalogo();
+  }
 }
 
 function renderTabelaVazia() {
