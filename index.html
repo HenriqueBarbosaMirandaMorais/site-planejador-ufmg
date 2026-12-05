@@ -31,6 +31,7 @@
       color: #bae6fd; padding: 0.55rem 2rem; font-size: 0.84rem;
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;
     }
+    .header-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
     .container { display: grid; grid-template-columns: 430px 1fr; gap: 1.5rem; padding: 1.5rem; flex: 1; }
     @media (max-width: 1024px) { .container { grid-template-columns: 1fr; padding: 1rem; } }
 
@@ -214,7 +215,7 @@
         margin: 5mm;
       }
       :root {
-        --row-h: 62px;
+        --row-h: 72px;
       }
       * {
         -webkit-print-color-adjust: exact !important;
@@ -322,13 +323,16 @@
         border: 1px solid rgba(15, 23, 42, 0.35) !important;
         border-radius: 3px !important;
         padding: 2px 3px !important;
-        line-height: 1.08 !important;
+        line-height: 1.12 !important;
         gap: 1px !important;
-        overflow: hidden !important;
+        overflow: visible !important;
+        word-break: normal !important;
+        overflow-wrap: break-word !important;
+        hyphens: none !important;
       }
-      .slot-block strong { font-size: 0.62rem !important; line-height: 1.08 !important; }
-      .slot-block .materia-nome { font-size: 0.58rem !important; line-height: 1.08 !important; }
-      .slot-block small { font-size: 0.56rem !important; line-height: 1.08 !important; }
+      .slot-block strong { font-size: 0.6rem !important; line-height: 1.1 !important; word-break: normal !important; overflow-wrap: normal !important; }
+      .slot-block .materia-nome { font-size: 0.56rem !important; line-height: 1.1 !important; word-break: normal !important; overflow-wrap: break-word !important; }
+      .slot-block small { font-size: 0.54rem !important; line-height: 1.1 !important; word-break: normal !important; overflow-wrap: normal !important; }
       #asyncSection { margin-top: 2px !important; }
       #asyncSection h3 { font-size: 0.7rem !important; color: #334155 !important; margin-bottom: 2px !important; }
       .badge {
@@ -374,7 +378,7 @@
             <option value="TODAS">Todas (Obrig., Opt. e Hum.)</option>
             <option value="OBRIGATORIA">Apenas Obrigatórias</option>
             <option value="OPTATIVA">Apenas Optativas</option>
-            <option value="HUMANAS">Apenas Humanas (120h)</option>
+            <option value="HUMANIDADES">Apenas Humanidades (120h)</option>
           </select>
         </div>
         <div>
@@ -395,7 +399,7 @@
         </div>
       </div>
 
-      <input type="text" id="searchInput" placeholder="Código, nome ou professor (ex: ELE034, Sociológica, Victor)..." />
+      <input type="text" id="searchInput" placeholder="Código, nome ou professor (ex: ELE034, Cultura, Victor)..." />
 
       <div class="filters">
         <label><input type="checkbox" id="onlyFitsSchedule" /> Apenas as que cabem na grade atual</label>
@@ -480,7 +484,6 @@ let percursoSelecionado = "LIVRE";
 let disciplinasMap = {};
 let selecionadas = {};
 let gradesGeradas = [];
-let ultimaGradeValida = null;
 let gradeAtualIdx = 0;
 let materiaInspecionada = null;
 let codigoModalAtual = null;
@@ -498,57 +501,37 @@ const BLOCOS_PADRAO = [
   { label: "20:55 - 22:35", ini: 1255, fim: 1355 }
 ];
 
-// Prefixos departamentais da UFMG de engenharia/exatas/computação (nunca são Humanas)
-const PREFIXOS_EXATAS_ENG = new Set([
-  "ELE", "ELT", "ENG", "ENE", "MAT", "FIS", "EST", "DCC", "QUI", "INF", "TEL", "AUT", "MEC", "PRO"
+// Prefixos departamentais da UFMG que contam para a Formação Humanística (120h)
+const PREFIXOS_HUMANIDADES = new Set([
+  "FIL", // Filosofia
+  "HIS", // História
+  "SOC", // Sociologia
+  "ANT", // Antropologia
+  "PSI", // Psicologia
+  "LET", // Letras
+  "COM", // Comunicação Social
+  "DIR", // Direito
+  "ECN", // Ciências Econômicas
+  "EDU", // Educação / FaE
+  "POL", // Ciência Política
+  "GEO", // Geografia
+  "FCH", // Faculdade de Filosofia e Ciências Humanas
+  "ART", // Artes
+  "MUS", // Música
+  "EBA", // Escola de Belas Artes
+  "BIB", // Biblioteconomia / Ciência da Informação
+  "ARQ", // Arquitetura e Urbanismo
+  "ADM", // Administração
+  "CIC", // Ciências Contábeis
+  "DEM"  // Demografia
 ]);
-
-// Prefixos departamentais da UFMG que contam para a formação em Humanas (120h)
-const PREFIXOS_HUMANAS = new Set([
-  "FIL", "HIS", "SOC", "SOA", "ANT", "PSI", "LET", "COM", "DIR",
-  "ECN", "EDU", "FAE", "POL", "DCP", "GEO", "FCH", "ART", "MUS",
-  "EBA", "BIB", "ECI", "ARQ", "ADM", "CAD", "CIC", "DEM", "DAE",
-  "FALE", "TEO", "CRE", "TUR", "LAS"
-]);
-
-// Termos específicos no título para disciplinas de Humanas sem conflito com exatas/elétrica
-const TERMOS_HUMANAS = [
-  "sociolog", "filosof", "antropolog", "historia da cultura",
-  "historia social", "historia contemporanea", "historia do brasil",
-  "etica", "cidadania", "direitos humanos", "ciencia politica",
-  "psicolog", "educacao", "literatura", "estetica", "linguistica",
-  "geografia humana", "economia politica"
-];
 
 const CORES = ["#38bdf8", "#4ade80", "#facc15", "#f472b6", "#a78bfa", "#fb923c", "#2dd4bf", "#f87171", "#a3e635"];
 
-function normalizarTexto(str) {
-  return String(str || "")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
-}
-
-function isDisciplinaHumanas(codigo, titulo = "") {
-  const cleanCod = String(codigo || "").trim().toUpperCase();
-  const prefixo3 = cleanCod.slice(0, 3);
-  const prefixo4 = cleanCod.slice(0, 4);
-
-  if (PREFIXOS_EXATAS_ENG.has(prefixo3)) {
-    return false;
-  }
-
-  if (PREFIXOS_HUMANAS.has(prefixo3) || PREFIXOS_HUMANAS.has(prefixo4)) {
-    return true;
-  }
-
-  if (titulo) {
-    const titNorm = normalizarTexto(titulo);
-    if (TERMOS_HUMANAS.some(termo => titNorm.includes(termo))) {
-      return true;
-    }
-  }
-  return false;
+function isDisciplinaHumanidades(codigo) {
+  if (!codigo) return false;
+  const prefixo = String(codigo).trim().slice(0, 3).toUpperCase();
+  return PREFIXOS_HUMANIDADES.has(prefixo);
 }
 
 function formatarHorarioColuna(label) {
@@ -595,26 +578,20 @@ function buscarNoPercurso(perc, codigo) {
   return null;
 }
 
-function getTituloPorCodigo(codigo) {
-  const encontrada = rawTurmas.find(x => x.codigo === codigo);
-  return encontrada ? encontrada.titulo : "";
-}
-
-function getInfoCurricular(codigo, titulo = "") {
-  const tit = titulo || getTituloPorCodigo(codigo);
-  const ehHumanas = isDisciplinaHumanas(codigo, tit);
+function getInfoCurricular(codigo) {
+  const ehHumanidades = isDisciplinaHumanidades(codigo);
 
   if (!percursosLista.length) {
-    if (ehHumanas) {
+    if (ehHumanidades) {
       return {
-        tipo: "HUMANAS",
-        ehHumanas: true,
+        tipo: "HUMANIDADES",
+        ehHumanidades: true,
         semestre: null,
-        label: "Humanas (120h)",
-        tagHtml: `<span class="tag tag-hum">Humanas (120h)</span>`
+        label: "Formação Humanística (120h)",
+        tagHtml: `<span class="tag tag-hum">Humanidades (120h)</span>`
       };
     }
-    return { tipo: "NAO_CLASSIFICADA", ehHumanas: false, semestre: null, label: "Consulta livre", tagHtml: "" };
+    return { tipo: "NAO_CLASSIFICADA", ehHumanidades: false, semestre: null, label: "Consulta livre", tagHtml: "" };
   }
 
   if (percursoSelecionado === "LIVRE") {
@@ -636,7 +613,7 @@ function getInfoCurricular(codigo, titulo = "") {
     if (countOb === percursosLista.length && sems.length === 1) {
       return {
         tipo: "OBRIGATORIA",
-        ehHumanas,
+        ehHumanidades,
         semestre: sems[0],
         label: `Obrigatória (Núcleo Comum) • ${sems[0]}º sem.`,
         tagHtml: `<span class="tag tag-ob">Obrig. ${sems[0]}º sem.</span>`
@@ -646,7 +623,7 @@ function getInfoCurricular(codigo, titulo = "") {
       const semTxt = sems.length ? `${sems.join("/")}º sem.` : "";
       return {
         tipo: "OBRIGATORIA",
-        ehHumanas,
+        ehHumanidades,
         semestre: sems[0] || null,
         label: `Obrigatória em ${countOb}/${percursosLista.length} percursos (${semTxt})`,
         tagHtml: `<span class="tag tag-ob">Obrig. (${countOb}/${percursosLista.length} perc. • ${semTxt})</span>`
@@ -655,24 +632,24 @@ function getInfoCurricular(codigo, titulo = "") {
     if (countOp > 0) {
       return {
         tipo: "OPTATIVA",
-        ehHumanas,
+        ehHumanidades,
         semestre: null,
-        label: ehHumanas ? "Optativa • Humanas (120h)" : "Optativa",
-        tagHtml: `<span class="tag tag-op">Optativa</span>${ehHumanas ? `<span class="tag tag-hum">Humanas</span>` : ""}`
+        label: ehHumanidades ? "Optativa • Humanidades (120h)" : "Optativa",
+        tagHtml: `<span class="tag tag-op">Optativa</span>${ehHumanidades ? `<span class="tag tag-hum">Humanidades</span>` : ""}`
       };
     }
-    if (ehHumanas) {
+    if (ehHumanidades) {
       return {
-        tipo: "HUMANAS",
-        ehHumanas: true,
+        tipo: "HUMANIDADES",
+        ehHumanidades: true,
         semestre: null,
-        label: "Humanas (120h)",
-        tagHtml: `<span class="tag tag-hum">Humanas (120h)</span>`
+        label: "Formação Humanística (120h)",
+        tagHtml: `<span class="tag tag-hum">Humanidades (120h)</span>`
       };
     }
     return {
       tipo: "OUTRA",
-      ehHumanas: false,
+      ehHumanidades: false,
       semestre: null,
       label: "Formação Livre / Outras",
       tagHtml: `<span class="tag tag-other">Livre / Outra</span>`
@@ -680,13 +657,13 @@ function getInfoCurricular(codigo, titulo = "") {
   }
 
   const perc = percursosLista[Number(percursoSelecionado)];
-  if (!perc) return { tipo: "OUTRA", ehHumanas, semestre: null, label: "", tagHtml: "" };
+  if (!perc) return { tipo: "OUTRA", ehHumanidades, semestre: null, label: "", tagHtml: "" };
 
   const res = buscarNoPercurso(perc, codigo);
   if (res?.tipo === "OBRIGATORIA") {
     return {
       tipo: "OBRIGATORIA",
-      ehHumanas,
+      ehHumanidades,
       semestre: res.semestre,
       label: `Obrigatória • ${res.semestre}º sem.`,
       tagHtml: `<span class="tag tag-ob">Obrig. ${res.semestre}º sem.</span>`
@@ -695,37 +672,36 @@ function getInfoCurricular(codigo, titulo = "") {
   if (res?.tipo === "OPTATIVA") {
     return {
       tipo: "OPTATIVA",
-      ehHumanas,
+      ehHumanidades,
       semestre: null,
-      label: ehHumanas ? "Optativa • Humanas (120h)" : "Optativa no percurso",
-      tagHtml: `<span class="tag tag-op">Optativa</span>${ehHumanas ? `<span class="tag tag-hum">Humanas</span>` : ""}`
+      label: ehHumanidades ? "Optativa • Humanidades (120h)" : "Optativa no percurso",
+      tagHtml: `<span class="tag tag-op">Optativa</span>${ehHumanidades ? `<span class="tag tag-hum">Humanidades</span>` : ""}`
     };
   }
-  if (ehHumanas) {
+  if (ehHumanidades) {
     return {
-      tipo: "HUMANAS",
-      ehHumanas: true,
+      tipo: "HUMANIDADES",
+      ehHumanidades: true,
       semestre: null,
-      label: "Humanas (120h)",
-      tagHtml: `<span class="tag tag-hum">Humanas (120h)</span>`
+      label: "Formação Humanística (120h)",
+      tagHtml: `<span class="tag tag-hum">Humanidades (120h)</span>`
     };
   }
   return {
     tipo: "OUTRA",
-    ehHumanas: false,
+    ehHumanidades: false,
     semestre: null,
     label: "Formação Livre / Fora do percurso",
     tagHtml: `<span class="tag tag-other">Livre / Outra</span>`
   };
 }
 
-// Lê SEMPRE de rawTurmas para não ser corrompida pelos filtros de catálogo
-function obterDisciplinaCompleta(codigo, filtrarConflitoGrade = false, excluirProprioCodigo = false) {
-  const hideZero = document.getElementById("hideZeroVagas")?.checked ?? true;
-  const turmasCod = rawTurmas.filter(x => x.codigo === codigo && (!hideZero || x.vagas > 0));
+function obterDisciplinaCompleta(codigo) {
+  if (disciplinasMap[codigo]) return disciplinasMap[codigo];
+  const turmasCod = rawTurmas.filter(x => x.codigo === codigo);
   if (!turmasCod.length) return null;
 
-  const baseObj = {
+  const base = {
     codigo,
     titulo: turmasCod[0].titulo,
     ch: turmasCod[0].ch,
@@ -743,20 +719,11 @@ function obterDisciplinaCompleta(codigo, filtrarConflitoGrade = false, excluirPr
         texto: `${h.dia} ${h.inicio}-${h.fim}`
       }))
     };
-    if (t.tipo.startsWith("Prá")) baseObj.praticas.push(obj);
-    else baseObj.teoricas.push(obj);
+    if (t.tipo.startsWith("Prá")) base.praticas.push(obj);
+    else base.teoricas.push(obj);
   });
 
-  if (!filtrarConflitoGrade) return baseObj;
-
-  const slotsOcupados = obterSlotsOcupadosGradeAtual(excluirProprioCodigo ? codigo : null);
-  if (!slotsOcupados.length) return baseObj;
-
-  return {
-    ...baseObj,
-    teoricas: baseObj.teoricas.filter(t => !temConflito(slotsOcupados, t.slotsMin || [])),
-    praticas: baseObj.praticas.filter(p => !temConflito(slotsOcupados, p.slotsMin || []))
-  };
+  return base;
 }
 
 fetch("ofertas.json")
@@ -805,21 +772,13 @@ document.getElementById("percursoSelect").addEventListener("change", (e) => {
   if (gradesGeradas.length) renderGradeAtual();
 });
 
-function obterSlotsOcupadosGradeAtual(ignorarCodigo = null) {
+function obterSlotsOcupadosGradeAtual() {
   if (gradesGeradas.length && gradesGeradas[gradeAtualIdx]) {
-    return gradesGeradas[gradeAtualIdx].turmas
-      .filter(t => !ignorarCodigo || t.codigo !== ignorarCodigo)
-      .flatMap(t => t.slotsMin || []);
-  }
-  if (ultimaGradeValida && ultimaGradeValida.turmas) {
-    return ultimaGradeValida.turmas
-      .filter(t => !ignorarCodigo || t.codigo !== ignorarCodigo)
-      .flatMap(t => t.slotsMin || []);
+    return gradesGeradas[gradeAtualIdx].turmas.flatMap(t => t.slotsMin || []);
   }
   const slots = [];
   Object.keys(selecionadas).forEach(cod => {
-    if (ignorarCodigo && cod === ignorarCodigo) return;
-    const d = obterDisciplinaCompleta(cod, false);
+    const d = obterDisciplinaCompleta(cod);
     if (!d) return;
     const cfg = selecionadas[cod];
     if (cfg.fixoTeo && cfg.fixoTeo !== "ALL") {
@@ -834,44 +793,38 @@ function obterSlotsOcupadosGradeAtual(ignorarCodigo = null) {
   return slots;
 }
 
-function turmaCabeNaGrade(turma, slotsOcupados) {
+function disciplinaCabeNaGrade(codigo, slotsOcupados) {
+  if (selecionadas[codigo]) return false;
   if (!slotsOcupados.length) return true;
-  return !temConflito(slotsOcupados, turma.slotsMin || []);
-}
-
-function disciplinaCabeNaGrade(codigo, slotsOcupados, turmasValidas = null) {
-  if (!slotsOcupados.length) return true;
-  const d = obterDisciplinaCompleta(codigo, false);
+  const d = obterDisciplinaCompleta(codigo);
   if (!d) return false;
 
-  const teosOrig = turmasValidas ? turmasValidas.teoricas : d.teoricas;
-  const prasOrig = turmasValidas ? turmasValidas.praticas : d.praticas;
+  const teos = d.teoricas.length ? d.teoricas : [null];
+  const pras = d.praticas.length ? d.praticas : [null];
 
-  const teosCompativeis = teosOrig.filter(t => turmaCabeNaGrade(t, slotsOcupados));
-  const prasCompativeis = prasOrig.filter(p => turmaCabeNaGrade(p, slotsOcupados));
-
-  if (teosOrig.length > 0 && prasOrig.length > 0) {
-    for (const t of teosCompativeis) {
-      for (const p of prasCompativeis) {
-        if (!temConflito(t.slotsMin || [], p.slotsMin || [])) {
-          return true;
-        }
+  for (const t of teos) {
+    for (const p of pras) {
+      if (!t && !p) continue;
+      if (t && p && temConflito(t.slotsMin || [], p.slotsMin || [])) continue;
+      const comboSlots = [
+        ...(t ? (t.slotsMin || []) : []),
+        ...(p ? (p.slotsMin || []) : [])
+      ];
+      if (!temConflito(slotsOcupados, comboSlots)) {
+        return true;
       }
     }
-    return false;
   }
-  if (teosOrig.length > 0) return teosCompativeis.length > 0;
-  if (prasOrig.length > 0) return prasCompativeis.length > 0;
   return false;
 }
 
 function reconstruirCatalogo() {
-  const onlyFits = document.getElementById("onlyFitsSchedule").checked;
+  const onlyEle = document.getElementById("onlyEletrica").checked;
+  const includeHum = document.getElementById("includeHumanidades").checked;
   const hideZero = document.getElementById("hideZeroVagas").checked;
   const hidePos = document.getElementById("hidePos").checked;
   const natFilter = document.getElementById("naturezaFilter").value;
   const semFilter = document.getElementById("semestreFilter").value;
-  const slotsOcupados = onlyFits ? obterSlotsOcupadosGradeAtual() : [];
 
   disciplinasMap = {};
 
@@ -879,16 +832,32 @@ function reconstruirCatalogo() {
     if (hidePos && t.codigo === "ENG030") return;
     if (hideZero && t.vagas === 0) return;
 
-    const infoCurr = getInfoCurricular(t.codigo, t.titulo);
+    const infoCurr = getInfoCurricular(t.codigo);
+    const ehEletrica = t.demandantes.toUpperCase().includes("ELÉTRICA") || t.demandantes.toUpperCase().includes("ELETRICA");
+    const liberaPorHumanidades = infoCurr.ehHumanidades && (includeHum || natFilter === "HUMANIDADES");
 
-    if (natFilter === "HUMANAS") {
-      if (!infoCurr.ehHumanas) return;
+    if (onlyEle && !ehEletrica && !liberaPorHumanidades) return;
+
+    if (natFilter === "HUMANIDADES") {
+      if (!infoCurr.ehHumanidades) return;
     } else if (natFilter !== "TODAS" && infoCurr.tipo !== natFilter) {
       return;
     }
 
     if (semFilter !== "TODOS") {
       if (infoCurr.tipo !== "OBRIGATORIA" || String(infoCurr.semestre) !== semFilter) return;
+    }
+
+    if (onlyFits && !disciplinaCabeNaGrade(t.codigo, slotsOcupados)) return;
+
+    if (!disciplinasMap[t.codigo]) {
+      disciplinasMap[t.codigo] = {
+        codigo: t.codigo,
+        titulo: t.titulo,
+        ch: t.ch,
+        teoricas: [],
+        praticas: []
+      };
     }
 
     const turmaObj = {
@@ -901,32 +870,12 @@ function reconstruirCatalogo() {
       }))
     };
 
-    if (onlyFits && !turmaCabeNaGrade(turmaObj, slotsOcupados)) return;
-
-    if (!disciplinasMap[t.codigo]) {
-      disciplinasMap[t.codigo] = {
-        codigo: t.codigo,
-        titulo: t.titulo,
-        ch: t.ch,
-        teoricas: [],
-        praticas: []
-      };
-    }
-
     if (t.tipo.startsWith("Prá")) {
       disciplinasMap[t.codigo].praticas.push(turmaObj);
     } else {
       disciplinasMap[t.codigo].teoricas.push(turmaObj);
     }
   });
-
-  if (onlyFits && slotsOcupados.length) {
-    Object.keys(disciplinasMap).forEach(cod => {
-      if (!disciplinaCabeNaGrade(cod, slotsOcupados, disciplinasMap[cod])) {
-        delete disciplinasMap[cod];
-      }
-    });
-  }
 
   if (materiaInspecionada && !disciplinasMap[materiaInspecionada]) {
     fecharDetalhes();
@@ -935,12 +884,18 @@ function reconstruirCatalogo() {
   }
 
   renderListaBusca();
-  renderSelecionadas();
 }
 
-["searchInput", "onlyFitsSchedule", "hideZeroVagas", "hidePos", "naturezaFilter", "semestreFilter"].forEach(id => {
+["searchInput", "onlyEletrica", "includeHumanidades", "hideZeroVagas", "hidePos", "naturezaFilter", "semestreFilter"].forEach(id => {
   document.getElementById(id).addEventListener("input", reconstruirCatalogo);
 });
+
+function normalizarTexto(str) {
+  return String(str || "")
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase();
+}
 
 function renderListaBusca() {
   const termo = normalizarTexto(document.getElementById("searchInput").value);
@@ -959,7 +914,7 @@ function renderListaBusca() {
 
   lista.forEach(d => {
     const jaSelecionada = Boolean(selecionadas[d.codigo]);
-    const infoCurr = getInfoCurricular(d.codigo, d.titulo);
+    const infoCurr = getInfoCurricular(d.codigo);
     const div = document.createElement("div");
     div.className = "course-item";
     div.innerHTML = `
@@ -980,8 +935,7 @@ function renderListaBusca() {
 }
 
 function inspecionarMateria(codigo) {
-  const onlyFits = document.getElementById("onlyFitsSchedule").checked;
-  const d = obterDisciplinaCompleta(codigo, onlyFits, true);
+  const d = obterDisciplinaCompleta(codigo);
   const panel = document.getElementById("courseDetailsPanel");
   if (!d) {
     fecharDetalhes();
@@ -990,7 +944,7 @@ function inspecionarMateria(codigo) {
   materiaInspecionada = codigo;
   const todasTurmas = [...d.teoricas, ...d.praticas];
   const jaSelecionada = Boolean(selecionadas[codigo]);
-  const infoCurr = getInfoCurricular(codigo, d.titulo);
+  const infoCurr = getInfoCurricular(codigo);
 
   const turmasHtml = todasTurmas.map(t => {
     const horariosTxt = t.slotsMin.length
@@ -1075,7 +1029,7 @@ function renderSelecionadas() {
   const onlyFits = document.getElementById("onlyFitsSchedule")?.checked;
   container.innerHTML = "";
   codigos.forEach((cod, idx) => {
-    const d = obterDisciplinaCompleta(cod, onlyFits, true);
+    const d = obterDisciplinaCompleta(cod, onlyFits);
     if (!d) return;
 
     const infoCurr = getInfoCurricular(d.codigo, d.titulo);
@@ -1134,7 +1088,7 @@ function gerarGrades(manterSelecaoSePossivel = false) {
     : null;
 
   const opcoesPorMateria = codigos.map(cod => {
-    const d = obterDisciplinaCompleta(cod, false) || { teoricas: [], praticas: [] };
+    const d = obterDisciplinaCompleta(cod) || { teoricas: [], praticas: [] };
     const cfg = selecionadas[cod];
     const teos = cfg.fixoTeo === "ALL" ? d.teoricas : d.teoricas.filter(t => t.id === cfg.fixoTeo);
     const pras = cfg.fixoPra === "ALL" ? d.praticas : d.praticas.filter(t => t.id === cfg.fixoPra);
@@ -1211,14 +1165,12 @@ function gerarGrades(manterSelecaoSePossivel = false) {
     if (idxMatch >= 0) gradeAtualIdx = idxMatch;
   }
 
-  ultimaGradeValida = gradesGeradas[gradeAtualIdx];
   renderGradeAtual();
 }
 
 function mudarGrade(delta) {
   if (!gradesGeradas.length) return;
   gradeAtualIdx = (gradeAtualIdx + delta + gradesGeradas.length) % gradesGeradas.length;
-  ultimaGradeValida = gradesGeradas[gradeAtualIdx];
   renderGradeAtual();
 }
 
@@ -1234,7 +1186,7 @@ function imprimirGrade() {
 
 function abrirModalMateria(codigo) {
   const onlyFits = document.getElementById("onlyFitsSchedule")?.checked;
-  const d = obterDisciplinaCompleta(codigo, onlyFits, true);
+  const d = obterDisciplinaCompleta(codigo, onlyFits);
   if (!d) return;
   codigoModalAtual = codigo;
 
@@ -1335,7 +1287,6 @@ function ciclarAlternativaMateria(codigo) {
     const mudou = idsAtuais.size !== idsCand.size || [...idsAtuais].some(id => !idsCand.has(id));
     if (mudou) {
       gradeAtualIdx = idxCand;
-      ultimaGradeValida = gradesGeradas[gradeAtualIdx];
       renderGradeAtual();
       abrirModalMateria(codigo);
       return;
@@ -1350,7 +1301,6 @@ function removerDaGradeModal(codigo) {
     gerarGrades(false);
   } else {
     gradesGeradas = [];
-    ultimaGradeValida = null;
     renderGradeAtual();
   }
 }
@@ -1379,9 +1329,14 @@ function renderGradeAtual() {
     counter.textContent = "Nenhuma grade gerada";
     stats.textContent = "Ajuste suas opções à esquerda.";
     renderTabelaVazia();
-    if (document.getElementById("onlyFitsSchedule")?.checked) {
-      reconstruirCatalogo();
-    }
+
+const _origRenderGradeAtual = renderGradeAtual;
+renderGradeAtual = function() {
+  _origRenderGradeAtual();
+  if (document.getElementById("onlyFitsSchedule")?.checked) {
+    reconstruirCatalogo();
+  }
+};
     return;
   }
 
@@ -1405,12 +1360,12 @@ function renderGradeAtual() {
   const celulasMap = {};
   g.turmas.forEach(t => {
     const cor = CORES[codigosOrdem.indexOf(t.codigo) % CORES.length];
-    const infoCurr = getInfoCurricular(t.codigo, t.titulo);
+    const infoCurr = getInfoCurricular(t.codigo);
     const rotuloCurr = infoCurr.tipo === "OBRIGATORIA" && infoCurr.semestre
       ? `Obrig. ${infoCurr.semestre}º sem.`
       : (infoCurr.tipo === "OPTATIVA"
         ? "Optativa"
-        : (infoCurr.ehHumanas ? "Humanas" : ""));
+        : (infoCurr.ehHumanidades ? "Humanidades" : ""));
 
     t.slotsMin.forEach(s => {
       const idxLinha = encontrarLinhaInicial(s.ini);
@@ -1464,10 +1419,6 @@ function renderGradeAtual() {
 
     tbody.appendChild(tr);
   });
-
-  if (document.getElementById("onlyFitsSchedule")?.checked) {
-    reconstruirCatalogo();
-  }
 }
 
 function renderTabelaVazia() {
