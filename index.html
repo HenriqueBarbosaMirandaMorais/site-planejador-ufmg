@@ -184,7 +184,6 @@
       .slot-block small { font-size: 0.61rem; }
     }
 
-    /* Modal para editar matéria clicada na grade */
     .modal-backdrop {
       position: fixed; inset: 0; background: rgba(2, 6, 23, 0.75);
       display: none; align-items: center; justify-content: center; z-index: 50; padding: 1rem;
@@ -208,7 +207,6 @@
       background: var(--bg); padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
     }
 
-    /* Estilos exclusivos para impressão / salvar em PDF em 1 folha A4 paisagem */
     @media print {
       @page {
         size: A4 landscape;
@@ -378,7 +376,7 @@
             <option value="TODAS">Todas (Obrig., Opt. e Hum.)</option>
             <option value="OBRIGATORIA">Apenas Obrigatórias</option>
             <option value="OPTATIVA">Apenas Optativas</option>
-            <option value="HUMANIDADES">Apenas Humanidades (120h)</option>
+            <option value="HUMANAS">Apenas Humanidades (120h)</option>
           </select>
         </div>
         <div>
@@ -466,7 +464,6 @@
   </div>
 </div>
 
-<!-- Modal Interativo ao Clicar em um Bloco da Grade -->
 <div class="modal-backdrop" id="gradeModal" onclick="fecharModalBackdrop(event)">
   <div class="modal-card">
     <div class="modal-head">
@@ -501,29 +498,10 @@ const BLOCOS_PADRAO = [
   { label: "20:55 - 22:35", ini: 1255, fim: 1355 }
 ];
 
-// Prefixos departamentais da UFMG que contam para a Formação Humanística (120h)
 const PREFIXOS_HUMANIDADES = new Set([
-  "FIL", // Filosofia
-  "HIS", // História
-  "SOC", // Sociologia
-  "ANT", // Antropologia
-  "PSI", // Psicologia
-  "LET", // Letras
-  "COM", // Comunicação Social
-  "DIR", // Direito
-  "ECN", // Ciências Econômicas
-  "EDU", // Educação / FaE
-  "POL", // Ciência Política
-  "GEO", // Geografia
-  "FCH", // Faculdade de Filosofia e Ciências Humanas
-  "ART", // Artes
-  "MUS", // Música
-  "EBA", // Escola de Belas Artes
-  "BIB", // Biblioteconomia / Ciência da Informação
-  "ARQ", // Arquitetura e Urbanismo
-  "ADM", // Administração
-  "CIC", // Ciências Contábeis
-  "DEM"  // Demografia
+  "FIL", "HIS", "SOC", "ANT", "PSI", "LET", "COM", "DIR",
+  "ECN", "EDU", "POL", "GEO", "FCH", "ART", "MUS", "EBA",
+  "BIB", "ARQ", "ADM", "CIC", "DEM"
 ]);
 
 const CORES = ["#38bdf8", "#4ade80", "#facc15", "#f472b6", "#a78bfa", "#fb923c", "#2dd4bf", "#f87171", "#a3e635"];
@@ -793,17 +771,19 @@ function obterSlotsOcupadosGradeAtual() {
   return slots;
 }
 
-function disciplinaCabeNaGrade(codigo, slotsOcupados) {
-  if (selecionadas[codigo]) return false;
-  if (!slotsOcupados.length) return true;
+function disciplinaCabeNaGrade(codigo, slotsOcupados, turmasValidas = null) {
+  if (!slotsOcupados || !slotsOcupados.length) return true;
   const d = obterDisciplinaCompleta(codigo);
   if (!d) return false;
 
-  const teos = d.teoricas.length ? d.teoricas : [null];
-  const pras = d.praticas.length ? d.praticas : [null];
+  const teos = turmasValidas ? turmasValidas.teoricas : d.teoricas;
+  const pras = turmasValidas ? turmasValidas.praticas : d.praticas;
 
-  for (const t of teos) {
-    for (const p of pras) {
+  const teosPool = teos.length ? teos : [null];
+  const prasPool = pras.length ? pras : [null];
+
+  for (const t of teosPool) {
+    for (const p of prasPool) {
       if (!t && !p) continue;
       if (t && p && temConflito(t.slotsMin || [], p.slotsMin || [])) continue;
       const comboSlots = [
@@ -819,12 +799,12 @@ function disciplinaCabeNaGrade(codigo, slotsOcupados) {
 }
 
 function reconstruirCatalogo() {
-  const onlyEle = document.getElementById("onlyEletrica").checked;
-  const includeHum = document.getElementById("includeHumanidades").checked;
-  const hideZero = document.getElementById("hideZeroVagas").checked;
-  const hidePos = document.getElementById("hidePos").checked;
-  const natFilter = document.getElementById("naturezaFilter").value;
-  const semFilter = document.getElementById("semestreFilter").value;
+  const onlyFits = Boolean(document.getElementById("onlyFitsSchedule")?.checked);
+  const hideZero = Boolean(document.getElementById("hideZeroVagas")?.checked);
+  const hidePos = Boolean(document.getElementById("hidePos")?.checked);
+  const natFilter = document.getElementById("naturezaFilter")?.value || "TODAS";
+  const semFilter = document.getElementById("semestreFilter")?.value || "TODOS";
+  const slotsOcupados = onlyFits ? obterSlotsOcupadosGradeAtual() : [];
 
   disciplinasMap = {};
 
@@ -832,13 +812,9 @@ function reconstruirCatalogo() {
     if (hidePos && t.codigo === "ENG030") return;
     if (hideZero && t.vagas === 0) return;
 
-    const infoCurr = getInfoCurricular(t.codigo);
-    const ehEletrica = t.demandantes.toUpperCase().includes("ELÉTRICA") || t.demandantes.toUpperCase().includes("ELETRICA");
-    const liberaPorHumanidades = infoCurr.ehHumanidades && (includeHum || natFilter === "HUMANIDADES");
+    const infoCurr = getInfoCurricular(t.codigo, t.titulo);
 
-    if (onlyEle && !ehEletrica && !liberaPorHumanidades) return;
-
-    if (natFilter === "HUMANIDADES") {
+    if (natFilter === "HUMANAS") {
       if (!infoCurr.ehHumanidades) return;
     } else if (natFilter !== "TODAS" && infoCurr.tipo !== natFilter) {
       return;
@@ -847,8 +823,6 @@ function reconstruirCatalogo() {
     if (semFilter !== "TODOS") {
       if (infoCurr.tipo !== "OBRIGATORIA" || String(infoCurr.semestre) !== semFilter) return;
     }
-
-    if (onlyFits && !disciplinaCabeNaGrade(t.codigo, slotsOcupados)) return;
 
     if (!disciplinasMap[t.codigo]) {
       disciplinasMap[t.codigo] = {
@@ -877,6 +851,14 @@ function reconstruirCatalogo() {
     }
   });
 
+  if (onlyFits && slotsOcupados.length) {
+    Object.keys(disciplinasMap).forEach(cod => {
+      if (!disciplinaCabeNaGrade(cod, slotsOcupados, disciplinasMap[cod])) {
+        delete disciplinasMap[cod];
+      }
+    });
+  }
+
   if (materiaInspecionada && !disciplinasMap[materiaInspecionada]) {
     fecharDetalhes();
   } else if (materiaInspecionada) {
@@ -886,14 +868,14 @@ function reconstruirCatalogo() {
   renderListaBusca();
 }
 
-["searchInput", "onlyEletrica", "includeHumanidades", "hideZeroVagas", "hidePos", "naturezaFilter", "semestreFilter"].forEach(id => {
+["searchInput", "onlyFitsSchedule", "hideZeroVagas", "hidePos", "naturezaFilter", "semestreFilter"].forEach(id => {
   document.getElementById(id).addEventListener("input", reconstruirCatalogo);
 });
 
 function normalizarTexto(str) {
   return String(str || "")
     .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
+    .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase();
 }
 
@@ -1026,13 +1008,12 @@ function renderSelecionadas() {
     return;
   }
 
-  const onlyFits = document.getElementById("onlyFitsSchedule")?.checked;
   container.innerHTML = "";
   codigos.forEach((cod, idx) => {
-    const d = obterDisciplinaCompleta(cod, onlyFits);
+    const d = obterDisciplinaCompleta(cod);
     if (!d) return;
 
-    const infoCurr = getInfoCurricular(d.codigo, d.titulo);
+    const infoCurr = getInfoCurricular(d.codigo);
     const cor = CORES[idx % CORES.length];
     const div = document.createElement("div");
     div.className = "selected-chip";
@@ -1185,12 +1166,11 @@ function imprimirGrade() {
 }
 
 function abrirModalMateria(codigo) {
-  const onlyFits = document.getElementById("onlyFitsSchedule")?.checked;
-  const d = obterDisciplinaCompleta(codigo, onlyFits);
+  const d = obterDisciplinaCompleta(codigo);
   if (!d) return;
   codigoModalAtual = codigo;
 
-  const infoCurr = getInfoCurricular(codigo, d.titulo);
+  const infoCurr = getInfoCurricular(codigo);
   const cfg = selecionadas[codigo] || { fixoTeo: "ALL", fixoPra: "ALL" };
   const gradeAtual = gradesGeradas[gradeAtualIdx];
   const turmasNaGrade = gradeAtual ? gradeAtual.turmas.filter(t => t.codigo === codigo) : [];
@@ -1329,14 +1309,6 @@ function renderGradeAtual() {
     counter.textContent = "Nenhuma grade gerada";
     stats.textContent = "Ajuste suas opções à esquerda.";
     renderTabelaVazia();
-
-const _origRenderGradeAtual = renderGradeAtual;
-renderGradeAtual = function() {
-  _origRenderGradeAtual();
-  if (document.getElementById("onlyFitsSchedule")?.checked) {
-    reconstruirCatalogo();
-  }
-};
     return;
   }
 
