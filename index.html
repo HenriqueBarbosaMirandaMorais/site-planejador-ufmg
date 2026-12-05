@@ -17,6 +17,7 @@
       --ok: #22c55e;
       --border: #334155;
       --row-h: 132px;
+      --print-row-h: 78px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
     body { background: var(--bg); color: var(--text); display: flex; flex-direction: column; min-height: 100vh; }
@@ -207,14 +208,11 @@
       background: var(--bg); padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
     }
 
-  /* Estilos exclusivos para impressão / salvar em PDF */
+    /* Estilos exclusivos para impressão / salvar em PDF em A4 paisagem */
     @media print {
       @page {
         size: A4 landscape;
         margin: 5mm;
-      }
-      :root {
-        --row-h: 78px;
       }
       * {
         -webkit-print-color-adjust: exact !important;
@@ -280,38 +278,38 @@
         width: 100% !important;
         min-width: 0 !important;
         table-layout: fixed !important;
-        font-size: 0.66rem !important;
+        font-size: 0.64rem !important;
       }
       .timetable tr {
-        height: auto !important;
+        height: var(--print-row-h) !important;
         page-break-inside: avoid !important;
         break-inside: avoid !important;
       }
       .timetable thead tr,
       .timetable th {
-        height: 24px !important;
+        height: 22px !important;
         background: #f1f5f9 !important;
         color: #0f172a !important;
         border: 1px solid #94a3b8 !important;
         padding: 2px !important;
-        font-size: 0.68rem !important;
+        font-size: 0.66rem !important;
       }
       .timetable th:first-child,
       .timetable td.time-col {
         position: static !important;
         width: 84px !important;
-        min-height: var(--row-h) !important;
-        height: auto !important;
+        height: var(--print-row-h) !important;
+        min-height: var(--print-row-h) !important;
         background: #f8fafc !important;
         color: #334155 !important;
         border: 1px solid #94a3b8 !important;
-        padding: 2px 3px !important;
-        font-size: 0.64rem !important;
+        padding: 1px 3px !important;
+        font-size: 0.62rem !important;
         white-space: nowrap !important;
       }
       .timetable td.day-cell {
-        min-height: var(--row-h) !important;
-        height: auto !important;
+        height: var(--print-row-h) !important;
+        min-height: var(--print-row-h) !important;
         background: #ffffff !important;
         border: 1px solid #cbd5e1 !important;
         overflow: visible !important;
@@ -319,35 +317,28 @@
       .hora-sep { display: inline !important; }
       .hora-ini, .hora-fim { display: inline !important; }
       .slot-block {
-        position: relative !important;
-        top: 0 !important;
-        left: 0 !important;
-        right: 0 !important;
-        height: auto !important;
-        min-height: calc(var(--row-h) - 6px) !important;
-        margin: 2px !important;
         justify-content: flex-start !important;
         border: 1px solid rgba(15, 23, 42, 0.35) !important;
         border-radius: 3px !important;
-        padding: 2px 4px !important;
-        line-height: 1.15 !important;
+        padding: 2px 3px !important;
+        line-height: 1.12 !important;
         gap: 1px !important;
         overflow: visible !important;
         word-break: normal !important;
         overflow-wrap: break-word !important;
         hyphens: none !important;
       }
-      .slot-block strong { font-size: 0.64rem !important; line-height: 1.12 !important; }
-      .slot-block .materia-nome { font-size: 0.6rem !important; line-height: 1.12 !important; }
-      .slot-block small { font-size: 0.58rem !important; line-height: 1.12 !important; }
-      #asyncSection { margin-top: 4px !important; }
-      #asyncSection h3 { font-size: 0.72rem !important; color: #334155 !important; margin-bottom: 2px !important; }
+      .slot-block strong { font-size: 0.62rem !important; line-height: 1.1 !important; }
+      .slot-block .materia-nome { font-size: 0.58rem !important; line-height: 1.1 !important; }
+      .slot-block small { font-size: 0.56rem !important; line-height: 1.1 !important; }
+      #asyncSection { margin-top: 2px !important; }
+      #asyncSection h3 { font-size: 0.7rem !important; color: #334155 !important; margin-bottom: 2px !important; }
       .badge {
         background: #f1f5f9 !important;
         color: #0f172a !important;
         border: 1px solid #cbd5e1 !important;
         padding: 2px 5px !important;
-        font-size: 0.66rem !important;
+        font-size: 0.64rem !important;
       }
     }
   </style>
@@ -1233,6 +1224,30 @@ function mudarGrade(delta) {
   renderGradeAtual();
 }
 
+function ajustarAlturaImpressao() {
+  const root = document.documentElement;
+  const cells = document.querySelectorAll("#timetable td.day-cell");
+  let maiorAltura = 78;
+
+  cells.forEach(td => {
+    const blocos = td.querySelectorAll(".slot-block");
+    blocos.forEach(b => {
+      const fator = parseFloat(b.dataset.fatorEscala || "1") || 1;
+      const alturaEquivalenteLinha = Math.ceil(b.scrollHeight / fator) + 8;
+      if (alturaEquivalenteLinha > maiorAltura) {
+        maiorAltura = alturaEquivalenteLinha;
+      }
+    });
+  });
+
+  root.style.setProperty("--print-row-h", `${maiorAltura}px`);
+}
+
+window.addEventListener("beforeprint", ajustarAlturaImpressao);
+window.addEventListener("afterprint", () => {
+  document.documentElement.style.removeProperty("--print-row-h");
+});
+
 function imprimirGrade() {
   if (!gradesGeradas.length) {
     document.getElementById("alertArea").innerHTML =
@@ -1240,6 +1255,7 @@ function imprimirGrade() {
     return;
   }
   fecharModal();
+  ajustarAlturaImpressao();
   window.print();
 }
 
@@ -1438,6 +1454,7 @@ function renderGradeAtual() {
 
       celulasMap[chave].push({
         cor,
+        fatorEscala,
         topPct: offsetPct,
         heightPct: alturaPct,
         codigo: t.codigo,
@@ -1462,7 +1479,7 @@ function renderGradeAtual() {
 
       itens.forEach(item => {
         td.innerHTML += `
-          <div class="slot-block" onclick="abrirModalMateria('${item.codigo}')" style="top:calc(${item.topPct}% + 2px); height:calc(${item.heightPct}% - 4px); background:${item.cor};" title="${item.title}">
+          <div class="slot-block" data-fator-escala="${item.fatorEscala}" onclick="abrirModalMateria('${item.codigo}')" style="top:calc(${item.topPct}% + 2px); height:calc(${item.heightPct}% - 4px); background:${item.cor};" title="${item.title}">
             <strong>${item.codigo} (${item.id})${item.rotuloCurr ? ` • ${item.rotuloCurr}` : ""}</strong>
             <span class="materia-nome">${item.titulo}</span>
             <small>${item.horaSlot} • ${item.profCurto}</small>
