@@ -17,7 +17,7 @@
       --ok: #22c55e;
       --border: #334155;
       --row-h: 132px;
-      --print-row-h: 76px;
+      --print-row-h: 74px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
     body { background: var(--bg); color: var(--text); display: flex; flex-direction: column; min-height: 100vh; }
@@ -208,11 +208,11 @@
       background: var(--bg); padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
     }
 
-    /* Impressão em paisagem: apenas a agenda, fileiras uniformes e dentro da página */
+    /* Impressão limpa: apenas a agenda, fileiras uniformes e texto sem cortes */
     @media print {
       @page {
-        size: A4 landscape;
-        margin: 6mm;
+        size: landscape;
+        margin: 5mm;
       }
       * {
         -webkit-print-color-adjust: exact !important;
@@ -227,7 +227,7 @@
         min-height: 0 !important;
         margin: 0 !important;
         padding: 0 !important;
-        overflow: hidden !important;
+        overflow: visible !important;
       }
       header,
       .notice-banner,
@@ -254,7 +254,7 @@
         width: 100% !important;
       }
       .table-scroll {
-        overflow: hidden !important;
+        overflow: visible !important;
         width: 100% !important;
         border: 1px solid #94a3b8 !important;
         border-radius: 3px !important;
@@ -275,7 +275,7 @@
       }
       .timetable thead tr,
       .timetable th {
-        height: 22px !important;
+        height: 24px !important;
         background: #f1f5f9 !important;
         color: #0f172a !important;
         border: 1px solid #94a3b8 !important;
@@ -290,7 +290,7 @@
         background: #f8fafc !important;
         color: #334155 !important;
         border: 1px solid #94a3b8 !important;
-        padding: 1px 2px !important;
+        padding: 2px 3px !important;
         font-size: 0.6rem !important;
         white-space: nowrap !important;
       }
@@ -298,22 +298,25 @@
         height: var(--print-row-h) !important;
         background: #ffffff !important;
         border: 1px solid #cbd5e1 !important;
-        overflow: hidden !important;
+        overflow: visible !important;
       }
       .hora-sep { display: inline !important; }
       .hora-ini, .hora-fim { display: inline !important; }
       .slot-block {
-        justify-content: center !important;
+        justify-content: flex-start !important;
         border: 1px solid rgba(15, 23, 42, 0.35) !important;
         border-radius: 3px !important;
         padding: 2px 3px !important;
-        line-height: 1.06 !important;
+        line-height: 1.12 !important;
         gap: 1px !important;
-        overflow: hidden !important;
+        overflow: visible !important;
+        word-break: normal !important;
+        overflow-wrap: break-word !important;
+        hyphens: none !important;
       }
-      .slot-block strong { font-size: 0.6rem !important; line-height: 1.06 !important; }
-      .slot-block .materia-nome { font-size: 0.56rem !important; line-height: 1.06 !important; }
-      .slot-block small { font-size: 0.54rem !important; line-height: 1.06 !important; }
+      .slot-block strong { font-size: 0.6rem !important; line-height: 1.1 !important; }
+      .slot-block .materia-nome { font-size: 0.56rem !important; line-height: 1.1 !important; }
+      .slot-block small { font-size: 0.54rem !important; line-height: 1.1 !important; }
     }
   </style>
 </head>
@@ -1196,10 +1199,8 @@ function mudarGrade(delta) {
 
 function ajustarAlturaImpressao() {
   const root = document.documentElement;
-  const totalLinhas = BLOCOS_PADRAO.length || 8;
-  // Limite seguro para 8 linhas + cabeçalho caberem em 1 folha A4 paisagem sem estourar
-  const maxAlturaPorLinha = 78;
-  const minAlturaPorLinha = 64;
+  const maxAlturaPorLinha = 80;
+  const minAlturaPorLinha = 68;
   let maiorNecessaria = minAlturaPorLinha;
 
   const cells = document.querySelectorAll("#timetable td.day-cell");
