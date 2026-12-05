@@ -17,7 +17,7 @@
       --ok: #22c55e;
       --border: #334155;
       --row-h: 132px;
-      --print-row-h: 78px;
+      --print-row-h: 76px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
     body { background: var(--bg); color: var(--text); display: flex; flex-direction: column; min-height: 100vh; }
@@ -208,11 +208,11 @@
       background: var(--bg); padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
     }
 
-    /* Estilos exclusivos para impressão / salvar em PDF em A4 paisagem */
+    /* Impressão em paisagem: apenas a agenda, fileiras uniformes e dentro da página */
     @media print {
       @page {
         size: A4 landscape;
-        margin: 5mm;
+        margin: 6mm;
       }
       * {
         -webkit-print-color-adjust: exact !important;
@@ -222,34 +222,25 @@
       html, body {
         background: #ffffff !important;
         color: #0f172a !important;
+        width: 100% !important;
         height: auto !important;
         min-height: 0 !important;
-        overflow: visible !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: hidden !important;
       }
-      header {
-        background: #ffffff !important;
-        border-bottom: 1.5px solid #94a3b8 !important;
-        padding: 0 0 3px 0 !important;
-        margin-bottom: 4px !important;
-      }
-      header h1 {
-        color: #0f172a !important;
-        font-size: 0.95rem !important;
-      }
-      header p {
-        color: #475569 !important;
-        font-size: 0.68rem !important;
-      }
-      .header-actions,
+      header,
       .notice-banner,
       .sidebar-col,
-      .nav-controls,
+      .nav-bar,
       #alertArea,
+      #asyncSection,
       .modal-backdrop {
         display: none !important;
       }
       .container {
         display: block !important;
+        width: 100% !important;
         padding: 0 !important;
         margin: 0 !important;
         flex: none !important;
@@ -258,27 +249,24 @@
         background: #ffffff !important;
         border: none !important;
         padding: 0 !important;
-        gap: 4px !important;
+        margin: 0 !important;
+        gap: 0 !important;
+        width: 100% !important;
       }
-      .nav-bar {
-        background: #f8fafc !important;
-        border: 1px solid #cbd5e1 !important;
-        padding: 3px 8px !important;
-        color: #0f172a !important;
-        gap: 4px !important;
-      }
-      #gradeCounter { font-size: 0.8rem !important; }
-      #gradeStats { color: #334155 !important; font-size: 0.68rem !important; }
       .table-scroll {
-        overflow: visible !important;
+        overflow: hidden !important;
+        width: 100% !important;
         border: 1px solid #94a3b8 !important;
-        border-radius: 4px !important;
+        border-radius: 3px !important;
       }
       .timetable {
         width: 100% !important;
         min-width: 0 !important;
+        max-width: 100% !important;
         table-layout: fixed !important;
-        font-size: 0.64rem !important;
+        font-size: 0.62rem !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
       }
       .timetable tr {
         height: var(--print-row-h) !important;
@@ -292,54 +280,40 @@
         color: #0f172a !important;
         border: 1px solid #94a3b8 !important;
         padding: 2px !important;
-        font-size: 0.66rem !important;
+        font-size: 0.65rem !important;
       }
       .timetable th:first-child,
       .timetable td.time-col {
         position: static !important;
-        width: 84px !important;
+        width: 78px !important;
         height: var(--print-row-h) !important;
-        min-height: var(--print-row-h) !important;
         background: #f8fafc !important;
         color: #334155 !important;
         border: 1px solid #94a3b8 !important;
-        padding: 1px 3px !important;
-        font-size: 0.62rem !important;
+        padding: 1px 2px !important;
+        font-size: 0.6rem !important;
         white-space: nowrap !important;
       }
       .timetable td.day-cell {
         height: var(--print-row-h) !important;
-        min-height: var(--print-row-h) !important;
         background: #ffffff !important;
         border: 1px solid #cbd5e1 !important;
-        overflow: visible !important;
+        overflow: hidden !important;
       }
       .hora-sep { display: inline !important; }
       .hora-ini, .hora-fim { display: inline !important; }
       .slot-block {
-        justify-content: flex-start !important;
+        justify-content: center !important;
         border: 1px solid rgba(15, 23, 42, 0.35) !important;
         border-radius: 3px !important;
         padding: 2px 3px !important;
-        line-height: 1.12 !important;
+        line-height: 1.06 !important;
         gap: 1px !important;
-        overflow: visible !important;
-        word-break: normal !important;
-        overflow-wrap: break-word !important;
-        hyphens: none !important;
+        overflow: hidden !important;
       }
-      .slot-block strong { font-size: 0.62rem !important; line-height: 1.1 !important; }
-      .slot-block .materia-nome { font-size: 0.58rem !important; line-height: 1.1 !important; }
-      .slot-block small { font-size: 0.56rem !important; line-height: 1.1 !important; }
-      #asyncSection { margin-top: 2px !important; }
-      #asyncSection h3 { font-size: 0.7rem !important; color: #334155 !important; margin-bottom: 2px !important; }
-      .badge {
-        background: #f1f5f9 !important;
-        color: #0f172a !important;
-        border: 1px solid #cbd5e1 !important;
-        padding: 2px 5px !important;
-        font-size: 0.64rem !important;
-      }
+      .slot-block strong { font-size: 0.6rem !important; line-height: 1.06 !important; }
+      .slot-block .materia-nome { font-size: 0.56rem !important; line-height: 1.06 !important; }
+      .slot-block small { font-size: 0.54rem !important; line-height: 1.06 !important; }
     }
   </style>
 </head>
@@ -500,12 +474,10 @@ const BLOCOS_PADRAO = [
   { label: "20:55 - 22:35", ini: 1255, fim: 1355 }
 ];
 
-// Prefixos departamentais da UFMG de engenharia/exatas/computação (nunca são Humanas)
 const PREFIXOS_EXATAS_ENG = new Set([
   "ELE", "ELT", "ENG", "ENE", "MAT", "FIS", "EST", "DCC", "QUI", "INF", "TEL", "AUT", "MEC", "PRO"
 ]);
 
-// Prefixos departamentais da UFMG que contam para a formação em Humanas (120h)
 const PREFIXOS_HUMANAS = new Set([
   "FIL", "HIS", "SOC", "SOA", "ANT", "PSI", "LET", "COM", "DIR",
   "ECN", "EDU", "FAE", "POL", "DCP", "GEO", "FCH", "ART", "MUS",
@@ -513,7 +485,6 @@ const PREFIXOS_HUMANAS = new Set([
   "FALE", "TEO", "CRE", "TUR", "LAS"
 ]);
 
-// Termos específicos no título para disciplinas de Humanas sem conflito com exatas/elétrica
 const TERMOS_HUMANAS = [
   "sociolog", "filosof", "antropolog", "historia da cultura",
   "historia social", "historia contemporanea", "historia do brasil",
@@ -721,7 +692,6 @@ function getInfoCurricular(codigo, titulo = "") {
   };
 }
 
-// Lê SEMPRE de rawTurmas para não ser corrompida pelos filtros de catálogo
 function obterDisciplinaCompleta(codigo, filtrarConflitoGrade = false, excluirProprioCodigo = false) {
   const hideZero = document.getElementById("hideZeroVagas")?.checked ?? true;
   const turmasCod = rawTurmas.filter(x => x.codigo === codigo && (!hideZero || x.vagas > 0));
@@ -1226,21 +1196,26 @@ function mudarGrade(delta) {
 
 function ajustarAlturaImpressao() {
   const root = document.documentElement;
-  const cells = document.querySelectorAll("#timetable td.day-cell");
-  let maiorAltura = 78;
+  const totalLinhas = BLOCOS_PADRAO.length || 8;
+  // Limite seguro para 8 linhas + cabeçalho caberem em 1 folha A4 paisagem sem estourar
+  const maxAlturaPorLinha = 78;
+  const minAlturaPorLinha = 64;
+  let maiorNecessaria = minAlturaPorLinha;
 
+  const cells = document.querySelectorAll("#timetable td.day-cell");
   cells.forEach(td => {
     const blocos = td.querySelectorAll(".slot-block");
     blocos.forEach(b => {
       const fator = parseFloat(b.dataset.fatorEscala || "1") || 1;
-      const alturaEquivalenteLinha = Math.ceil(b.scrollHeight / fator) + 8;
-      if (alturaEquivalenteLinha > maiorAltura) {
-        maiorAltura = alturaEquivalenteLinha;
+      const req = Math.ceil(b.scrollHeight / fator) + 6;
+      if (req > maiorNecessaria) {
+        maiorNecessaria = req;
       }
     });
   });
 
-  root.style.setProperty("--print-row-h", `${maiorAltura}px`);
+  const alturaFinal = Math.min(Math.max(maiorNecessaria, minAlturaPorLinha), maxAlturaPorLinha);
+  root.style.setProperty("--print-row-h", `${alturaFinal}px`);
 }
 
 window.addEventListener("beforeprint", ajustarAlturaImpressao);
