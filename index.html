@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planejador de Matrícula — Engenharia Elétrica UFMG</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-light: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0284c7;
+      --danger: #ef4444;
+      --ok: #22c55e;
+      --border: #334155;
+      --row-h: 132px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: var(--bg); color: var(--text); display: flex; flex-direction: column; min-height: 100vh; }
+    header {
+      background: var(--panel); padding: 1rem 2rem; border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+    }
+    header h1 { font-size: 1.25rem; color: var(--accent); }
+    header p { font-size: 0.85rem; color: var(--muted); }
+    .notice-banner {
+      background: rgba(56, 189, 248, 0.12); border-bottom: 1px solid rgba(56, 189, 248, 0.35);
+      color: #bae6fd; padding: 0.55rem 2rem; font-size: 0.84rem;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;
+    }
+    .header-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .container { display: grid; grid-template-columns: 430px 1fr; gap: 1.5rem; padding: 1.5rem; flex: 1; }
+    @media (max-width: 1024px) { .container { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem;
+    }
+    .card h2 { font-size: 1.05rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+
+    input[type="text"], select {
+      width: 100%; padding: 0.6rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 0.88rem;
+    }
+    .filter-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+    .filters { display: flex; gap: 0.75rem; font-size: 0.82rem; color: var(--muted); align-items: center; flex-wrap: wrap; }
+    .filters label { display: flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+
+    .tag {
+      display: inline-block; padding: 0.15rem 0.45rem; border-radius: 4px; font-size: 0.72rem;
+      font-weight: 700; margin-left: 0.25rem; vertical-align: middle;
+    }
+    .tag-ob { background: rgba(56, 189, 248, 0.18); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.35); }
+    .tag-op { background: rgba(167, 139, 250, 0.18); color: #c4b5fd; border: 1px solid rgba(167, 139, 250, 0.35); }
+    .tag-other { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.3); }
+
+    .course-list { max-height: 350px; overflow-y: auto; display: flex; flex-direction: column; gap: 0.5rem; }
+    .course-item {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 0.65rem;
+      display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
+    }
+    .course-item strong { color: var(--accent); font-size: 0.88rem; }
+    .course-item span.meta { display: block; font-size: 0.78rem; color: var(--muted); margin-top: 0.2rem; }
+    .course-actions { display: flex; gap: 0.35rem; flex-shrink: 0; }
+
+    .details-box {
+      background: var(--bg); border: 1px solid var(--accent); border-radius: 8px;
+      padding: 0.9rem; display: flex; flex-direction: column; gap: 0.65rem;
+    }
+    .details-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; }
+    .details-header h3 { font-size: 0.95rem; color: var(--accent); }
+    .turma-detail-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 6px;
+      padding: 0.65rem 0.75rem; font-size: 0.8rem; display: flex; flex-direction: column; gap: 0.3rem;
+    }
+    .turma-detail-card.ativa { border-color: var(--accent); background: rgba(56, 189, 248, 0.08); }
+    .turma-detail-top { display: flex; justify-content: space-between; align-items: center; font-weight: 600; color: var(--text); gap: 0.5rem; }
+    .turma-detail-meta { color: var(--muted); line-height: 1.35; }
+
+    button {
+      background: var(--accent); color: #0f172a; border: none; padding: 0.5rem 0.85rem;
+      border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.85rem; transition: 0.15s;
+    }
+    button:hover { background: var(--accent-hover); color: #fff; }
+    button.btn-sm { padding: 0.35rem 0.6rem; font-size: 0.78rem; }
+    button.btn-danger { background: transparent; color: var(--danger); border: 1px solid var(--danger); padding: 0.3rem 0.6rem; }
+    button.btn-danger:hover { background: var(--danger); color: #fff; }
+    button.btn-secondary { background: var(--panel-light); color: var(--text); }
+    button.btn-secondary:hover { background: #475569; }
+    button.btn-active { background: var(--ok); color: #052e16; }
+
+    .selected-list { display: flex; flex-direction: column; gap: 0.5rem; }
+    .selected-chip {
+      background: var(--bg); border-left: 4px solid var(--accent); padding: 0.5rem 0.75rem;
+      border-radius: 4px; display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem;
+    }
+    .selected-chip select { width: auto; padding: 0.25rem 0.4rem; font-size: 0.78rem; margin-top: 0.35rem; }
+
+    .nav-bar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+      background: var(--bg); padding: 0.75rem 1rem; border-radius: 8px; border: 1px solid var(--border);
+    }
+    .timetable { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 0.8rem; }
+    .timetable th, .timetable td {
+      border: 1px solid var(--border); padding: 0; text-align: center; vertical-align: top;
+    }
+    .timetable th { background: var(--bg); color: var(--accent); font-weight: 600; padding: 0.45rem; }
+    .timetable td.time-col {
+      width: 95px; font-weight: 600; color: var(--muted); background: var(--bg);
+      padding: 0.4rem; vertical-align: middle; height: var(--row-h);
+    }
+    .day-cell {
+      height: var(--row-h); position: relative; padding: 0 !important; overflow: visible;
+    }
+    .slot-block {
+      position: absolute; left: 3px; right: 3px; z-index: 2; cursor: pointer;
+      border-radius: 6px; padding: 0.4rem 0.5rem; color: #0f172a; font-weight: 600;
+      text-align: left; font-size: 0.75rem; line-height: 1.22;
+      display: flex; flex-direction: column; justify-content: center; gap: 0.14rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28); transition: transform 0.12s, filter 0.12s;
+    }
+    .slot-block:hover { filter: brightness(1.07); transform: scale(1.01); z-index: 5; }
+    .slot-block strong { font-size: 0.78rem; }
+    .slot-block .materia-nome {
+      font-size: 0.69rem; font-weight: 700; line-height: 1.18;
+      white-space: normal; word-break: break-word;
+    }
+    .slot-block small {
+      display: block; font-weight: 500; font-size: 0.69rem; opacity: 0.94;
+      white-space: normal; word-break: break-word;
+    }
+    .async-box { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .badge { background: var(--panel-light); padding: 0.35rem 0.65rem; border-radius: 5px; font-size: 0.8rem; }
+    .status-msg { padding: 0.75rem; border-radius: 6px; background: rgba(239,68,68,0.15); color: #fca5a5; font-size: 0.88rem; }
+
+    /* Modal para editar matéria clicada na grade */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(2, 6, 23, 0.75);
+      display: none; align-items: center; justify-content: center; z-index: 50; padding: 1rem;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--panel); border: 1px solid var(--accent); border-radius: 12px;
+      width: 100%; max-width: 620px; max-height: 88vh; display: flex; flex-direction: column;
+      overflow: hidden; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+    .modal-head {
+      padding: 1rem 1.25rem; background: var(--bg); border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem;
+    }
+    .modal-head h3 { color: var(--accent); font-size: 1.05rem; }
+    .modal-body {
+      padding: 1.15rem 1.25rem; overflow-y: auto; display: flex; flex-direction: column; gap: 0.85rem;
+    }
+    .modal-toolbar {
+      display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: space-between; align-items: center;
+      background: var(--bg); padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Planejador de Matrícula — Engenharia Elétrica (UFMG)</h1>
+    <p>Percursos curriculares D-20199 • Gerador sem choque de horário • Clique na grade para trocar turma</p>
+  </div>
+  <div class="header-actions">
+    <label class="btn-secondary" style="padding:0.5rem 0.85rem; border-radius:6px; cursor:pointer; font-size:0.85rem;">
+      Carregar ofertas.json
+      <input type="file" id="jsonFileInput" accept=".json" style="display:none" />
+    </label>
+    <label class="btn-secondary" style="padding:0.5rem 0.85rem; border-radius:6px; cursor:pointer; font-size:0.85rem;">
+      Carregar percursos.json
+      <input type="file" id="percursosFileInput" accept=".json" style="display:none" />
+    </label>
+  </div>
+</header>
+
+<div class="notice-banner">
+  <span><strong>Aviso da base de dados:</strong> Este site utiliza a base de oferta de <strong>2026/2</strong> como referência para planejar o semestre <strong>2027/1</strong>.</span>
+  <span style="color:#94a3b8; font-size:0.78rem;">Dica: clique em qualquer bloco na grade para ver todas as turmas ou fixar outro horário.</span>
+</div>
+
+<div class="container">
+  <div style="display:flex; flex-direction:column; gap:1.5rem;">
+    <div class="card">
+      <h2>1. Percurso e Disciplinas</h2>
+
+      <div>
+        <label style="display:block; font-size:0.78rem; color:var(--muted); margin-bottom:0.25rem;">Percurso Curricular (D-20199)</label>
+        <select id="percursoSelect">
+          <option value="LIVRE">Consulta Livre (Sem percurso definido — Núcleo comum)</option>
+        </select>
+      </div>
+
+      <div class="filter-grid">
+        <div>
+          <label style="display:block; font-size:0.78rem; color:var(--muted); margin-bottom:0.25rem;">Natureza</label>
+          <select id="naturezaFilter">
+            <option value="TODAS">Todas (Obrig. e Opt.)</option>
+            <option value="OBRIGATORIA">Apenas Obrigatórias</option>
+            <option value="OPTATIVA">Apenas Optativas</option>
+          </select>
+        </div>
+        <div>
+          <label style="display:block; font-size:0.78rem; color:var(--muted); margin-bottom:0.25rem;">Semestre Regular</label>
+          <select id="semestreFilter">
+            <option value="TODOS">Todos os semestres</option>
+            <option value="1">1º Semestre</option>
+            <option value="2">2º Semestre</option>
+            <option value="3">3º Semestre</option>
+            <option value="4">4º Semestre</option>
+            <option value="5">5º Semestre</option>
+            <option value="6">6º Semestre</option>
+            <option value="7">7º Semestre</option>
+            <option value="8">8º Semestre</option>
+            <option value="9">9º Semestre</option>
+            <option value="10">10º Semestre</option>
+          </select>
+        </div>
+      </div>
+
+      <input type="text" id="searchInput" placeholder="Código, nome ou professor (ex: ELE034, Victor)..." />
+
+      <div class="filters">
+        <label><input type="checkbox" id="onlyEletrica" checked /> Demandadas por Eng. Elétrica</label>
+        <label><input type="checkbox" id="hideZeroVagas" checked /> Ocultar 0 vagas</label>
+        <label><input type="checkbox" id="hidePos" checked /> Ocultar Pós (ENG030)</label>
+      </div>
+
+      <div class="course-list" id="courseList"></div>
+      <div id="courseDetailsPanel" style="display:none;"></div>
+    </div>
+
+    <div class="card">
+      <h2>2. Matérias Escolhidas (<span id="selectedCount">0</span>)</h2>
+      <div class="selected-list" id="selectedList">
+        <p style="color:var(--muted); font-size:0.85rem;">Nenhuma matéria selecionada ainda.</p>
+      </div>
+      <div style="display:flex; gap:0.5rem; margin-top:0.5rem;">
+        <select id="sortMode">
+          <option value="janelas">Ordenar: Menos janelas (buracos)</option>
+          <option value="dias">Ordenar: Menos dias na semana</option>
+          <option value="manha">Ordenar: Preferência Manhã</option>
+        </select>
+        <button onclick="gerarGrades()">Gerar Grades</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="nav-bar">
+      <div>
+        <strong id="gradeCounter">Nenhuma grade gerada</strong>
+        <span id="gradeStats" style="display:block; font-size:0.8rem; color:var(--muted);">Selecione as matérias à esquerda e clique em "Gerar Grades".</span>
+      </div>
+      <div style="display:flex; gap:0.5rem;">
+        <button class="btn-secondary" onclick="mudarGrade(-1)">◀ Anterior</button>
+        <button class="btn-secondary" onclick="mudarGrade(1)">Próxima ▶</button>
+      </div>
+    </div>
+
+    <div id="alertArea"></div>
+
+    <div style="overflow-x:auto;">
+      <table class="timetable" id="timetable">
+        <thead>
+          <tr>
+            <th style="width:95px;">Horário</th>
+            <th>Seg</th>
+            <th>Ter</th>
+            <th>Qua</th>
+            <th>Qui</th>
+            <th>Sex</th>
+            <th>Sáb</th>
+          </tr>
+        </thead>
+        <tbody id="timetableBody"></tbody>
+      </table>
+    </div>
+
+    <div id="asyncSection" style="display:none;">
+      <h3 style="font-size:0.9rem; color:var(--muted); margin-bottom:0.4rem;">Disciplinas Online / Sem Horário Fixo na Grade:</h3>
+      <div class="async-box" id="asyncList"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Interativo ao Clicar em um Bloco da Grade -->
+<div class="modal-backdrop" id="gradeModal" onclick="fecharModalBackdrop(event)">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div id="modalHeaderInfo"></div>
+      <button class="btn-secondary btn-sm" onclick="fecharModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+let rawTurmas = [];
+let percursosLista = [];
+let percursoSelecionado = "LIVRE";
+let disciplinasMap = {};
+let selecionadas = {};
+let gradesGeradas = [];
+let gradeAtualIdx = 0;
+let materiaInspecionada = null;
+let codigoModalAtual = null;
+
+const DIAS = ["Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
+const DURACAO_PADRAO = 100;
+const BLOCOS_PADRAO = [
+  { label: "07:30 - 09:10", ini: 450, fim: 550 },
+  { label: "09:25 - 11:05", ini: 565, fim: 665 },
+  { label: "11:10 - 12:50", ini: 670, fim: 770 },
+  { label: "13:00 - 14:40", ini: 780, fim: 880 },
+  { label: "14:55 - 16:35", ini: 895, fim: 995 },
+  { label: "16:50 - 18:30", ini: 1010, fim: 1110 },
+  { label: "19:00 - 20:40", ini: 1140, fim: 1240 },
+  { label: "20:55 - 22:35", ini: 1255, fim: 1355 }
+];
+
+const CORES = ["#38bdf8", "#4ade80", "#facc15", "#f472b6", "#a78bfa", "#fb923c", "#2dd4bf", "#f87171", "#a3e635"];
+
+function toMin(hhmm) {
+  const [h, m] = hhmm.split(":").map(Number);
+  return h * 60 + m;
+}
+
+function nomeCurtoProf(nomeCompleto) {
+  if (!nomeCompleto) return "Prof. a definir";
+  const partes = nomeCompleto.trim().split(/\s+/);
+  if (partes.length <= 2) return nomeCompleto;
+  return `${partes[0]} ${partes[partes.length - 1]}`;
+}
+
+function encontrarLinhaInicial(slotIni) {
+  for (let i = 0; i < BLOCOS_PADRAO.length; i++) {
+    const b = BLOCOS_PADRAO[i];
+    if (slotIni >= b.ini && slotIni < b.fim) return i;
+  }
+  for (let i = 0; i < BLOCOS_PADRAO.length; i++) {
+    if (slotIni < BLOCOS_PADRAO[i].ini) return i;
+  }
+  return BLOCOS_PADRAO.length - 1;
+}
+
+function buscarNoPercurso(perc, codigo) {
+  const obMap = perc.obrigatorias_por_semestre || {};
+  for (const [semStr, cods] of Object.entries(obMap)) {
+    if (cods.includes(codigo)) {
+      return { tipo: "OBRIGATORIA", semestre: Number(semStr) };
+    }
+  }
+  if ((perc.optativas || []).includes(codigo)) {
+    return { tipo: "OPTATIVA", semestre: null };
+  }
+  return null;
+}
+
+function getInfoCurricular(codigo) {
+  if (!percursosLista.length) {
+    return { tipo: "NAO_CLASSIFICADA", semestre: null, label: "Consulta livre", tagHtml: "" };
+  }
+
+  if (percursoSelecionado === "LIVRE") {
+    let countOb = 0;
+    let countOp = 0;
+    const semestresOb = new Set();
+
+    percursosLista.forEach(p => {
+      const res = buscarNoPercurso(p, codigo);
+      if (res?.tipo === "OBRIGATORIA") {
+        countOb++;
+        semestresOb.add(res.semestre);
+      } else if (res?.tipo === "OPTATIVA") {
+        countOp++;
+      }
+    });
+
+    const sems = Array.from(semestresOb).sort((a, b) => a - b);
+    if (countOb === percursosLista.length && sems.length === 1) {
+      return {
+        tipo: "OBRIGATORIA",
+        semestre: sems[0],
+        label: `Obrigatória (Núcleo Comum) • ${sems[0]}º sem.`,
+        tagHtml: `<span class="tag tag-ob">Obrig. ${sems[0]}º sem.</span>`
+      };
+    }
+    if (countOb > 0) {
+      const semTxt = sems.length ? `${sems.join("/")}º sem.` : "";
+      return {
+        tipo: "OBRIGATORIA",
+        semestre: sems[0] || null,
+        label: `Obrigatória em ${countOb}/${percursosLista.length} percursos (${semTxt})`,
+        tagHtml: `<span class="tag tag-ob">Obrig. (${countOb}/${percursosLista.length} perc. • ${semTxt})</span>`
+      };
+    }
+    if (countOp > 0) {
+      return {
+        tipo: "OPTATIVA",
+        semestre: null,
+        label: "Optativa",
+        tagHtml: `<span class="tag tag-op">Optativa</span>`
+      };
+    }
+    return {
+      tipo: "OUTRA",
+      semestre: null,
+      label: "Formação Livre / Outras",
+      tagHtml: `<span class="tag tag-other">Livre / Outra</span>`
+    };
+  }
+
+  const perc = percursosLista[Number(percursoSelecionado)];
+  if (!perc) return { tipo: "OUTRA", semestre: null, label: "", tagHtml: "" };
+
+  const res = buscarNoPercurso(perc, codigo);
+  if (res?.tipo === "OBRIGATORIA") {
+    return {
+      tipo: "OBRIGATORIA",
+      semestre: res.semestre,
+      label: `Obrigatória • ${res.semestre}º sem.`,
+      tagHtml: `<span class="tag tag-ob">Obrig. ${res.semestre}º sem.</span>`
+    };
+  }
+  if (res?.tipo === "OPTATIVA") {
+    return {
+      tipo: "OPTATIVA",
+      semestre: null,
+      label: "Optativa no percurso",
+      tagHtml: `<span class="tag tag-op">Optativa</span>`
+    };
+  }
+  return {
+    tipo: "OUTRA",
+    semestre: null,
+    label: "Formação Livre / Fora do percurso",
+    tagHtml: `<span class="tag tag-other">Livre / Outra</span>`
+  };
+}
+
+function obterDisciplinaCompleta(codigo) {
+  if (disciplinasMap[codigo]) return disciplinasMap[codigo];
+  const turmasCod = rawTurmas.filter(x => x.codigo === codigo);
+  if (!turmasCod.length) return null;
+
+  const base = {
+    codigo,
+    titulo: turmasCod[0].titulo,
+    ch: turmasCod[0].ch,
+    teoricas: [],
+    praticas: []
+  };
+
+  turmasCod.forEach(t => {
+    const obj = {
+      ...t,
+      slotsMin: t.horarios.map(h => ({
+        dia: h.dia,
+        ini: toMin(h.inicio),
+        fim: toMin(h.fim),
+        texto: `${h.dia} ${h.inicio}-${h.fim}`
+      }))
+    };
+    if (t.tipo.startsWith("Prá")) base.praticas.push(obj);
+    else base.teoricas.push(obj);
+  });
+
+  return base;
+}
+
+fetch("ofertas.json")
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(data => {
+    rawTurmas = data;
+    reconstruirCatalogo();
+  })
+  .catch(() => {
+    document.getElementById("alertArea").innerHTML =
+      `<div class="status-msg">Clique em <strong>"Carregar ofertas.json"</strong> no topo para importar o arquivo gerado pelo script Python.</div>`;
+  });
+
+fetch("percursos.json")
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(data => inicializarPercursos(data))
+  .catch(() => {});
+
+document.getElementById("jsonFileInput").addEventListener("change", (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = (ev) => {
+    document.getElementById("alertArea").innerHTML = "";
+    rawTurmas = JSON.parse(ev.target.result);
+    reconstruirCatalogo();
+  };
+  reader.readAsText(file);
+});
+
+document.getElementById("percursosFileInput").addEventListener("change", (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = (ev) => {
+    inicializarPercursos(JSON.parse(ev.target.result));
+  };
+  reader.readAsText(file);
+});
+
+function inicializarPercursos(data) {
+  percursosLista = (Array.isArray(data) ? data : []).filter(p => {
+    const totalOb = Object.values(p.obrigatorias_por_semestre || {}).reduce((acc, arr) => acc + arr.length, 0);
+    return (totalOb > 0 || (p.optativas && p.optativas.length > 0)) && !String(p.nome).toLowerCase().endsWith(".pdf");
+  });
+
+  const select = document.getElementById("percursoSelect");
+  select.innerHTML = `<option value="LIVRE">Consulta Livre (Sem percurso definido — Núcleo comum)</option>`;
+
+  percursosLista.forEach((p, idx) => {
+    const opt = document.createElement("option");
+    opt.value = String(idx);
+    opt.textContent = p.identificador ? `${p.identificador} — ${p.nome}` : p.nome;
+    select.appendChild(opt);
+  });
+
+  percursoSelecionado = "LIVRE";
+  select.value = "LIVRE";
+  reconstruirCatalogo();
+  renderSelecionadas();
+  if (gradesGeradas.length) renderGradeAtual();
+}
+
+document.getElementById("percursoSelect").addEventListener("change", (e) => {
+  percursoSelecionado = e.target.value;
+  reconstruirCatalogo();
+  renderSelecionadas();
+  if (gradesGeradas.length) renderGradeAtual();
+});
+
+function reconstruirCatalogo() {
+  const onlyEle = document.getElementById("onlyEletrica").checked;
+  const hideZero = document.getElementById("hideZeroVagas").checked;
+  const hidePos = document.getElementById("hidePos").checked;
+  const natFilter = document.getElementById("naturezaFilter").value;
+  const semFilter = document.getElementById("semestreFilter").value;
+
+  disciplinasMap = {};
+
+  rawTurmas.forEach(t => {
+    if (hidePos && t.codigo === "ENG030") return;
+    if (hideZero && t.vagas === 0) return;
+    if (onlyEle && !t.demandantes.toUpperCase().includes("ELÉTRICA") && !t.demandantes.toUpperCase().includes("ELETRICA")) return;
+
+    const infoCurr = getInfoCurricular(t.codigo);
+    if (natFilter !== "TODAS" && infoCurr.tipo !== natFilter) return;
+    if (semFilter !== "TODOS") {
+      if (infoCurr.tipo !== "OBRIGATORIA" || String(infoCurr.semestre) !== semFilter) return;
+    }
+
+    if (!disciplinasMap[t.codigo]) {
+      disciplinasMap[t.codigo] = {
+        codigo: t.codigo,
+        titulo: t.titulo,
+        ch: t.ch,
+        teoricas: [],
+        praticas: []
+      };
+    }
+
+    const turmaObj = {
+      ...t,
+      slotsMin: t.horarios.map(h => ({
+        dia: h.dia,
+        ini: toMin(h.inicio),
+        fim: toMin(h.fim),
+        texto: `${h.dia} ${h.inicio}-${h.fim}`
+      }))
+    };
+
+    if (t.tipo.startsWith("Prá")) {
+      disciplinasMap[t.codigo].praticas.push(turmaObj);
+    } else {
+      disciplinasMap[t.codigo].teoricas.push(turmaObj);
+    }
+  });
+
+  if (materiaInspecionada && !disciplinasMap[materiaInspecionada]) {
+    fecharDetalhes();
+  } else if (materiaInspecionada) {
+    inspecionarMateria(materiaInspecionada);
+  }
+
+  renderListaBusca();
+}
+
+["searchInput", "onlyEletrica", "hideZeroVagas", "hidePos", "naturezaFilter", "semestreFilter"].forEach(id => {
+  document.getElementById(id).addEventListener("input", reconstruirCatalogo);
+});
+
+function renderListaBusca() {
+  const termo = document.getElementById("searchInput").value.toLowerCase();
+  const container = document.getElementById("courseList");
+  container.innerHTML = "";
+
+  const lista = Object.values(disciplinasMap).filter(d => {
+    const profs = [...d.teoricas, ...d.praticas].flatMap(t => t.professores).join(" ").toLowerCase();
+    return d.codigo.toLowerCase().includes(termo) || d.titulo.toLowerCase().includes(termo) || profs.includes(termo);
+  });
+
+  if (!lista.length) {
+    container.innerHTML = `<p style="color:var(--muted); font-size:0.85rem;">Nenhuma disciplina encontrada para os filtros selecionados.</p>`;
+    return;
+  }
+
+  lista.forEach(d => {
+    const jaSelecionada = Boolean(selecionadas[d.codigo]);
+    const infoCurr = getInfoCurricular(d.codigo);
+    const div = document.createElement("div");
+    div.className = "course-item";
+    div.innerHTML = `
+      <div>
+        <strong>${d.codigo} — ${d.titulo}</strong>
+        ${infoCurr.tagHtml}
+        <span class="meta">${d.ch}h • ${d.teoricas.length} Teó. / ${d.praticas.length} Prá.</span>
+      </div>
+      <div class="course-actions">
+        <button class="btn-secondary btn-sm" onclick="inspecionarMateria('${d.codigo}')">Detalhes</button>
+        <button class="btn-sm" ${jaSelecionada ? 'disabled style="opacity:0.5"' : ''} onclick="adicionarMateria('${d.codigo}')">
+          ${jaSelecionada ? "Adicionada" : "+ Adicionar"}
+        </button>
+      </div>
+    `;
+    container.appendChild(div);
+  });
+}
+
+function inspecionarMateria(codigo) {
+  const d = obterDisciplinaCompleta(codigo);
+  const panel = document.getElementById("courseDetailsPanel");
+  if (!d) {
+    fecharDetalhes();
+    return;
+  }
+  materiaInspecionada = codigo;
+  const todasTurmas = [...d.teoricas, ...d.praticas];
+  const jaSelecionada = Boolean(selecionadas[codigo]);
+  const infoCurr = getInfoCurricular(codigo);
+
+  const turmasHtml = todasTurmas.map(t => {
+    const horariosTxt = t.slotsMin.length
+      ? t.slotsMin.map(s => s.texto).join(" • ")
+      : "Sem horário fixo / Online";
+    const profsTxt = t.professores && t.professores.length
+      ? t.professores.join(", ")
+      : "Professor a definir";
+
+    return `
+      <div class="turma-detail-card">
+        <div class="turma-detail-top">
+          <span>Turma ${t.id || "-"} (${t.tipo || "N/I"})</span>
+          <span>${t.vagas} vagas</span>
+        </div>
+        <div class="turma-detail-meta">
+          <div><strong>Horários:</strong> ${horariosTxt}</div>
+          <div><strong>Professores:</strong> ${profsTxt}</div>
+          <div><strong>Oferta:</strong> ${t.oft || "-"} • <strong>Demandantes:</strong> ${t.demandantes || "-"}</div>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  panel.style.display = "block";
+  panel.innerHTML = `
+    <div class="details-box">
+      <div class="details-header">
+        <div>
+          <h3>${d.codigo} — ${d.titulo}</h3>
+          <span style="font-size:0.78rem; color:var(--muted);">Carga horária: ${d.ch}h • ${infoCurr.label}</span>
+        </div>
+        <div style="display:flex; gap:0.35rem;">
+          <button class="btn-sm" ${jaSelecionada ? 'disabled style="opacity:0.5"' : ''} onclick="adicionarMateria('${d.codigo}')">
+            ${jaSelecionada ? "Adicionada" : "+ Adicionar"}
+          </button>
+          <button class="btn-secondary btn-sm" onclick="fecharDetalhes()">✕</button>
+        </div>
+      </div>
+      <div style="max-height:240px; overflow-y:auto; display:flex; flex-direction:column; gap:0.45rem;">
+        ${turmasHtml || `<div class="turma-detail-meta">Nenhuma turma encontrada.</div>`}
+      </div>
+    </div>
+  `;
+}
+
+function fecharDetalhes() {
+  materiaInspecionada = null;
+  const panel = document.getElementById("courseDetailsPanel");
+  panel.style.display = "none";
+  panel.innerHTML = "";
+}
+
+function adicionarMateria(codigo) {
+  selecionadas[codigo] = { fixoTeo: "ALL", fixoPra: "ALL" };
+  renderListaBusca();
+  renderSelecionadas();
+  if (materiaInspecionada === codigo) {
+    inspecionarMateria(codigo);
+  }
+}
+
+function removerMateria(codigo) {
+  delete selecionadas[codigo];
+  renderListaBusca();
+  renderSelecionadas();
+  if (materiaInspecionada === codigo) {
+    inspecionarMateria(codigo);
+  }
+}
+
+function renderSelecionadas() {
+  const container = document.getElementById("selectedList");
+  const codigos = Object.keys(selecionadas);
+  document.getElementById("selectedCount").textContent = codigos.length;
+
+  if (codigos.length === 0) {
+    container.innerHTML = `<p style="color:var(--muted); font-size:0.85rem;">Nenhuma matéria selecionada ainda.</p>`;
+    return;
+  }
+
+  container.innerHTML = "";
+  codigos.forEach((cod, idx) => {
+    const d = obterDisciplinaCompleta(cod);
+    if (!d) return;
+
+    const infoCurr = getInfoCurricular(d.codigo);
+    const cor = CORES[idx % CORES.length];
+    const div = document.createElement("div");
+    div.className = "selected-chip";
+    div.style.borderLeftColor = cor;
+
+    let selectsHtml = "";
+    if (d.teoricas.length > 0) {
+      selectsHtml += `<select onchange="selecionadas['${cod}'].fixoTeo = this.value">
+        <option value="ALL">Teórica: Qualquer (${d.teoricas.length})</option>
+        ${d.teoricas.map(t => `<option value="${t.id}" ${selecionadas[cod].fixoTeo === t.id ? "selected" : ""}>${t.id} (${t.slotsMin.map(s=>s.texto).join(", ") || "Online"})</option>`).join("")}
+      </select> `;
+    }
+    if (d.praticas.length > 0) {
+      selectsHtml += `<select onchange="selecionadas['${cod}'].fixoPra = this.value">
+        <option value="ALL">Prática: Qualquer (${d.praticas.length})</option>
+        ${d.praticas.map(t => `<option value="${t.id}" ${selecionadas[cod].fixoPra === t.id ? "selected" : ""}>${t.id} (${t.slotsMin.map(s=>s.texto).join(", ") || "Online"})</option>`).join("")}
+      </select>`;
+    }
+
+    div.innerHTML = `
+      <div>
+        <strong>${d.codigo}</strong> — ${d.titulo}
+        ${infoCurr.tagHtml}
+        <div>${selectsHtml}</div>
+      </div>
+      <button class="btn-danger" onclick="removerMateria('${cod}')">✕</button>
+    `;
+    container.appendChild(div);
+  });
+}
+
+function temConflito(slotsA, slotsB) {
+  for (const a of slotsA) {
+    for (const b of slotsB) {
+      if (a.dia === b.dia && a.ini < b.fim && b.ini < a.fim) return true;
+    }
+  }
+  return false;
+}
+
+function gerarGrades(manterSelecaoSePossivel = false) {
+  const alertArea = document.getElementById("alertArea");
+  alertArea.innerHTML = "";
+  const codigos = Object.keys(selecionadas);
+
+  if (codigos.length === 0) {
+    alertArea.innerHTML = `<div class="status-msg">Adicione pelo menos uma disciplina antes de gerar grades.</div>`;
+    return;
+  }
+
+  const gradeAnterior = manterSelecaoSePossivel && gradesGeradas[gradeAtualIdx]
+    ? gradesGeradas[gradeAtualIdx].turmas
+    : null;
+
+  const opcoesPorMateria = codigos.map(cod => {
+    const d = obterDisciplinaCompleta(cod) || { teoricas: [], praticas: [] };
+    const cfg = selecionadas[cod];
+    const teos = cfg.fixoTeo === "ALL" ? d.teoricas : d.teoricas.filter(t => t.id === cfg.fixoTeo);
+    const pras = cfg.fixoPra === "ALL" ? d.praticas : d.praticas.filter(t => t.id === cfg.fixoPra);
+
+    const combos = [];
+    if (teos.length > 0 && pras.length > 0) {
+      for (const t of teos) {
+        for (const p of pras) {
+          if (!temConflito(t.slotsMin, p.slotsMin)) {
+            combos.push([t, p]);
+          }
+        }
+      }
+    } else if (teos.length > 0) {
+      teos.forEach(t => combos.push([t]));
+    } else if (pras.length > 0) {
+      pras.forEach(p => combos.push([p]));
+    }
+    return combos;
+  });
+
+  const resultados = [];
+  function backtrack(idx, atualTurmas, slotsAcumulados) {
+    if (resultados.length >= 500) return;
+    if (idx === opcoesPorMateria.length) {
+      resultados.push(atualTurmas);
+      return;
+    }
+    for (const pacote of opcoesPorMateria[idx]) {
+      const novosSlots = pacote.flatMap(t => t.slotsMin);
+      if (!temConflito(slotsAcumulados, novosSlots)) {
+        backtrack(idx + 1, [...atualTurmas, ...pacote], [...slotsAcumulados, ...novosSlots]);
+      }
+    }
+  }
+
+  backtrack(0, [], []);
+
+  if (resultados.length === 0) {
+    gradesGeradas = [];
+    renderGradeAtual();
+    alertArea.innerHTML = `<div class="status-msg">Nenhuma combinação sem conflito foi encontrada para essas disciplinas/turmas. Tente liberar turmas fixas ou remover uma matéria.</div>`;
+    return;
+  }
+
+  const mode = document.getElementById("sortMode").value;
+  gradesGeradas = resultados.map(turmas => {
+    const slots = turmas.flatMap(t => t.slotsMin);
+    const diasUnicos = new Set(slots.map(s => s.dia));
+    let janelasMin = 0;
+    diasUnicos.forEach(dia => {
+      const doDia = slots.filter(s => s.dia === dia).sort((a, b) => a.ini - b.ini);
+      for (let i = 1; i < doDia.length; i++) {
+        const gap = doDia[i].ini - doDia[i - 1].fim;
+        if (gap > 25) janelasMin += gap;
+      }
+    });
+    const mediaInicio = slots.length ? slots.reduce((acc, s) => acc + s.ini, 0) / slots.length : 0;
+    return { turmas, dias: diasUnicos.size, janelasMin, mediaInicio };
+  });
+
+  gradesGeradas.sort((a, b) => {
+    if (mode === "dias") return a.dias - b.dias || a.janelasMin - b.janelasMin;
+    if (mode === "manha") return a.mediaInicio - b.mediaInicio;
+    return a.janelasMin - b.janelasMin || a.dias - b.dias;
+  });
+
+  gradeAtualIdx = 0;
+  if (gradeAnterior) {
+    const assinaturaAnt = gradeAnterior.map(t => `${t.codigo}:${t.id}`).sort().join("|");
+    const idxMatch = gradesGeradas.findIndex(g =>
+      g.turmas.map(t => `${t.codigo}:${t.id}`).sort().join("|") === assinaturaAnt
+    );
+    if (idxMatch >= 0) gradeAtualIdx = idxMatch;
+  }
+
+  renderGradeAtual();
+}
+
+function mudarGrade(delta) {
+  if (!gradesGeradas.length) return;
+  gradeAtualIdx = (gradeAtualIdx + delta + gradesGeradas.length) % gradesGeradas.length;
+  renderGradeAtual();
+}
+
+function abrirModalMateria(codigo) {
+  const d = obterDisciplinaCompleta(codigo);
+  if (!d) return;
+  codigoModalAtual = codigo;
+
+  const infoCurr = getInfoCurricular(codigo);
+  const cfg = selecionadas[codigo] || { fixoTeo: "ALL", fixoPra: "ALL" };
+  const gradeAtual = gradesGeradas[gradeAtualIdx];
+  const turmasNaGrade = gradeAtual ? gradeAtual.turmas.filter(t => t.codigo === codigo) : [];
+  const idsAtuaisNaGrade = new Set(turmasNaGrade.map(t => t.id));
+
+  document.getElementById("modalHeaderInfo").innerHTML = `
+    <h3>${d.codigo} — ${d.titulo} ${infoCurr.tagHtml}</h3>
+    <span style="font-size:0.8rem; color:var(--muted);">Carga horária: ${d.ch}h • ${infoCurr.label}</span>
+  `;
+
+  const todasTurmas = [...d.teoricas, ...d.praticas];
+  const cardsHtml = todasTurmas.map(t => {
+    const isPratica = t.tipo.startsWith("Prá");
+    const fixadoAqui = isPratica ? cfg.fixoPra === t.id : cfg.fixoTeo === t.id;
+    const estaNaGrade = idsAtuaisNaGrade.has(t.id);
+    const horariosTxt = t.slotsMin.length
+      ? t.slotsMin.map(s => s.texto).join(" • ")
+      : "Sem horário fixo / Online";
+    const profsTxt = t.professores && t.professores.length
+      ? t.professores.join(", ")
+      : "Professor a definir";
+
+    return `
+      <div class="turma-detail-card ${estaNaGrade ? "ativa" : ""}">
+        <div class="turma-detail-top">
+          <span>
+            Turma ${t.id || "-"} (${t.tipo || "N/I"})
+            ${estaNaGrade ? `<span class="tag tag-ob">Na grade atual</span>` : ""}
+            ${fixadoAqui ? `<span class="tag tag-op">Fixada</span>` : ""}
+          </span>
+          <span>${t.vagas} vagas</span>
+        </div>
+        <div class="turma-detail-meta">
+          <div><strong>Horários:</strong> ${horariosTxt}</div>
+          <div><strong>Professores:</strong> ${profsTxt}</div>
+          <div><strong>Oferta:</strong> ${t.oft || "-"} • <strong>Demandantes:</strong> ${t.demandantes || "-"}</div>
+        </div>
+        <div style="display:flex; gap:0.4rem; margin-top:0.25rem; flex-wrap:wrap;">
+          <button class="btn-sm ${fixadoAqui ? "btn-active" : ""}" onclick="fixarTurmaModal('${codigo}', '${isPratica ? "PRA" : "TEO"}', '${t.id}')">
+            ${fixadoAqui ? "✓ Turma Fixada" : "Fixar nesta turma"}
+          </button>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  document.getElementById("modalBody").innerHTML = `
+    <div class="modal-toolbar">
+      <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
+        <button class="btn-secondary btn-sm" onclick="liberarTurmasModal('${codigo}')">Liberar todas as turmas</button>
+        <button class="btn-secondary btn-sm" onclick="ciclarAlternativaMateria('${codigo}')">Próx. opção sem choque ▶</button>
+      </div>
+      <button class="btn-danger btn-sm" onclick="removerDaGradeModal('${codigo}')">Remover da grade</button>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:0.55rem;">
+      ${cardsHtml}
+    </div>
+  `;
+
+  document.getElementById("gradeModal").classList.add("open");
+}
+
+function fixarTurmaModal(codigo, categoria, turmaId) {
+  if (!selecionadas[codigo]) selecionadas[codigo] = { fixoTeo: "ALL", fixoPra: "ALL" };
+  if (categoria === "PRA") {
+    selecionadas[codigo].fixoPra = selecionadas[codigo].fixoPra === turmaId ? "ALL" : turmaId;
+  } else {
+    selecionadas[codigo].fixoTeo = selecionadas[codigo].fixoTeo === turmaId ? "ALL" : turmaId;
+  }
+  renderSelecionadas();
+  renderListaBusca();
+  gerarGrades(false);
+  abrirModalMateria(codigo);
+}
+
+function liberarTurmasModal(codigo) {
+  if (!selecionadas[codigo]) return;
+  selecionadas[codigo].fixoTeo = "ALL";
+  selecionadas[codigo].fixoPra = "ALL";
+  renderSelecionadas();
+  renderListaBusca();
+  gerarGrades(false);
+  abrirModalMateria(codigo);
+}
+
+function ciclarAlternativaMateria(codigo) {
+  if (!gradesGeradas.length) return;
+  const atualTurmas = gradesGeradas[gradeAtualIdx].turmas;
+  const idsAtuais = new Set(atualTurmas.filter(t => t.codigo === codigo).map(t => t.id));
+
+  for (let offset = 1; offset <= gradesGeradas.length; offset++) {
+    const idxCand = (gradeAtualIdx + offset) % gradesGeradas.length;
+    const idsCand = new Set(gradesGeradas[idxCand].turmas.filter(t => t.codigo === codigo).map(t => t.id));
+    const mudou = idsAtuais.size !== idsCand.size || [...idsAtuais].some(id => !idsCand.has(id));
+    if (mudou) {
+      gradeAtualIdx = idxCand;
+      renderGradeAtual();
+      abrirModalMateria(codigo);
+      return;
+    }
+  }
+}
+
+function removerDaGradeModal(codigo) {
+  removerMateria(codigo);
+  fecharModal();
+  if (Object.keys(selecionadas).length > 0) {
+    gerarGrades(false);
+  } else {
+    gradesGeradas = [];
+    renderGradeAtual();
+  }
+}
+
+function fecharModal() {
+  codigoModalAtual = null;
+  document.getElementById("gradeModal").classList.remove("open");
+}
+
+function fecharModalBackdrop(e) {
+  if (e.target.id === "gradeModal") fecharModal();
+}
+
+function renderGradeAtual() {
+  const tbody = document.getElementById("timetableBody");
+  const counter = document.getElementById("gradeCounter");
+  const stats = document.getElementById("gradeStats");
+  const asyncSec = document.getElementById("asyncSection");
+  const asyncList = document.getElementById("asyncList");
+
+  tbody.innerHTML = "";
+  asyncSec.style.display = "none";
+  asyncList.innerHTML = "";
+
+  if (!gradesGeradas.length) {
+    counter.textContent = "Nenhuma grade gerada";
+    stats.textContent = "Ajuste suas opções à esquerda.";
+    renderTabelaVazia();
+    return;
+  }
+
+  const g = gradesGeradas[gradeAtualIdx];
+  const chTotal = g.turmas.reduce((acc, t, i, arr) =>
+    arr.findIndex(x => x.codigo === t.codigo) === i ? acc + t.ch : acc, 0);
+
+  counter.textContent = `Opção ${gradeAtualIdx + 1} de ${gradesGeradas.length}`;
+  stats.textContent = `${g.dias} dias na semana • ${Math.round(g.janelasMin / 60 * 10) / 10}h de janelas • ${chTotal}h totais`;
+
+  const codigosOrdem = Object.keys(selecionadas);
+  const semHorario = g.turmas.filter(t => t.slotsMin.length === 0);
+
+  if (semHorario.length > 0) {
+    asyncSec.style.display = "block";
+    semHorario.forEach(t => {
+      asyncList.innerHTML += `<span class="badge" style="cursor:pointer" onclick="abrirModalMateria('${t.codigo}')"><strong>${t.codigo} (${t.id})</strong> — ${t.titulo}</span>`;
+    });
+  }
+
+  const celulasMap = {};
+  g.turmas.forEach(t => {
+    const cor = CORES[codigosOrdem.indexOf(t.codigo) % CORES.length];
+    const infoCurr = getInfoCurricular(t.codigo);
+    const rotuloCurr = infoCurr.tipo === "OBRIGATORIA" && infoCurr.semestre
+      ? `Obrig. ${infoCurr.semestre}º sem.`
+      : (infoCurr.tipo === "OPTATIVA" ? "Optativa" : "");
+
+    t.slotsMin.forEach(s => {
+      const idxLinha = encontrarLinhaInicial(s.ini);
+      const bloco = BLOCOS_PADRAO[idxLinha];
+      const chave = `${idxLinha}-${s.dia}`;
+      if (!celulasMap[chave]) celulasMap[chave] = [];
+
+      const duracaoSlot = Math.max(s.fim - s.ini, DURACAO_PADRAO);
+      const fatorEscala = duracaoSlot / DURACAO_PADRAO;
+      const offsetPct = ((s.ini - bloco.ini) / DURACAO_PADRAO) * 100;
+      const alturaPct = fatorEscala * 100;
+      const profCurto = nomeCurtoProf(t.professores[0]);
+      const horaSlot = s.texto.split(" ")[1];
+
+      celulasMap[chave].push({
+        cor,
+        topPct: offsetPct,
+        heightPct: alturaPct,
+        codigo: t.codigo,
+        id: t.id,
+        titulo: t.titulo,
+        rotuloCurr,
+        horaSlot,
+        profCurto,
+        title: `${t.codigo} (${t.id}) — ${t.titulo} [${infoCurr.label}] (${s.texto}) • ${t.professores.join(", ") || "Prof. a definir"} — Clique para ver turmas/alterar`
+      });
+    });
+  });
+
+  BLOCOS_PADRAO.forEach((bloco, idxLinha) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td class="time-col">${bloco.label}</td>`;
+
+    DIAS.forEach(dia => {
+      const td = document.createElement("td");
+      td.className = "day-cell";
+      const itens = celulasMap[`${idxLinha}-${dia}`] || [];
+
+      itens.forEach(item => {
+        td.innerHTML += `
+          <div class="slot-block" onclick="abrirModalMateria('${item.codigo}')" style="top:calc(${item.topPct}% + 2px); height:calc(${item.heightPct}% - 4px); background:${item.cor};" title="${item.title}">
+            <strong>${item.codigo} (${item.id})${item.rotuloCurr ? ` • ${item.rotuloCurr}` : ""}</strong>
+            <span class="materia-nome">${item.titulo}</span>
+            <small>${item.horaSlot} • ${item.profCurto}</small>
+          </div>
+        `;
+      });
+
+      tr.appendChild(td);
+    });
+
+    tbody.appendChild(tr);
+  });
+}
+
+function renderTabelaVazia() {
+  const tbody = document.getElementById("timetableBody");
+  tbody.innerHTML = "";
+  BLOCOS_PADRAO.forEach(b => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td class="time-col">${b.label}</td>` + DIAS.map(() => `<td class="day-cell"></td>`).join("");
+    tbody.appendChild(tr);
+  });
+}
+
+renderTabelaVazia();
+</script>
+</body>
+</html>

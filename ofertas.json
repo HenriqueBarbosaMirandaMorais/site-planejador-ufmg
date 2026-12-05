@@ -1,0 +1,5874 @@
+[
+  {
+    "codigo": "COM089",
+    "titulo": "COMUNICACAO E MOVIMENTOS SOCIAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE PRODUÇÃO, ENGENHARIA ELÉTRICA e outros",
+    "oft": "COM",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "11:10"
+      }
+    ],
+    "professores": [
+      "Braulio De Britto Neves"
+    ]
+  },
+  {
+    "codigo": "COM090",
+    "titulo": "O DISCURSO MIDIATICO E A VIDA SOCIAL",
+    "ch": 60,
+    "demandantes": "ENGENHARIA CIVIL, ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA ELÉTRICA",
+    "oft": "COM",
+    "id": "TU",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "11:10"
+      }
+    ],
+    "professores": [
+      "Angela Cristina Salgueiro",
+      "Marques"
+    ]
+  },
+  {
+    "codigo": "DCC010",
+    "titulo": "COMPILADORES",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "DCC",
+    "id": "TN",
+    "tipo": "Teó.",
+    "vagas": 10,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "14:55",
+        "fim": "16:35"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Renato Antonio Celso",
+      "Ferreira"
+    ]
+  },
+  {
+    "codigo": "DCC011",
+    "titulo": "INTRODUÇÃO A BANCO DE DADOS",
+    "ch": 60,
+    "demandantes": "ESTATÍSTICA, MATEMÁTICA COMPUTACIONAL, ENGENHARIA DE CONTROLE E AUTOMAÇÃO e outros",
+    "oft": "DCC",
+    "id": "TB",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Rodrygo Luis Teodoro",
+      "Santos"
+    ]
+  },
+  {
+    "codigo": "DCC011",
+    "titulo": "INTRODUÇÃO A BANCO DE DADOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE PRODUÇÃO, ENGENHARIA DE SISTEMAS e outros",
+    "oft": "DCC",
+    "id": "TE",
+    "tipo": "Teó.",
+    "vagas": 54,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "19:00",
+        "fim": "20:40"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": [
+      "Michele Amaral Brandao"
+    ]
+  },
+  {
+    "codigo": "DCC017",
+    "titulo": "INTRODUCAO A ARQUITETURA DE COMPUTADORES",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "DCC",
+    "id": "TN",
+    "tipo": "T/P.",
+    "vagas": 10,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "14:55",
+        "fim": "16:35"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Rafael Follmann Faccenda"
+    ]
+  },
+  {
+    "codigo": "DCC023",
+    "titulo": "REDES DE COMPUTADORES",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, MATEMÁTICA COMPUTACIONAL, SISTEMAS DE INFORMAÇÃO e outros",
+    "oft": "DCC",
+    "id": "TM",
+    "tipo": "Teó.",
+    "vagas": 51,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "14:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Luiz Filipe Menezes Vieira"
+    ]
+  },
+  {
+    "codigo": "DCC024",
+    "titulo": "LINGUAGENS DE PROGRAMACAO",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, MATEMÁTICA COMPUTACIONAL, SISTEMAS DE INFORMAÇÃO e outros",
+    "oft": "DCC",
+    "id": "TE",
+    "tipo": "Teó.",
+    "vagas": 60,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "19:00",
+        "fim": "20:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": [
+      "Joao Eduardo Montandon De",
+      "Araujo Filho"
+    ]
+  },
+  {
+    "codigo": "DCC024",
+    "titulo": "LINGUAGENS DE PROGRAMACAO",
+    "ch": 60,
+    "demandantes": "SISTEMAS DE INFORMAÇÃO, ENGENHARIA ELÉTRICA, CIÊNCIA DA COMPUTAÇÃO e outros",
+    "oft": "DCC",
+    "id": "TM",
+    "tipo": "Teó.",
+    "vagas": 62,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "14:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Fernando Magno Quintao",
+      "Pereira"
+    ]
+  },
+  {
+    "codigo": "DCC033",
+    "titulo": "ANALISE NUMERICA",
+    "ch": 60,
+    "demandantes": "ESTATÍSTICA, ENGENHARIA ELÉTRICA",
+    "oft": "DCC",
+    "id": "TB",
+    "tipo": "Teó.",
+    "vagas": 70,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Alexandre Salles Da Cunha"
+    ]
+  },
+  {
+    "codigo": "DCC033",
+    "titulo": "ANALISE NUMERICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA AEROESPACIAL, ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA ELÉTRICA",
+    "oft": "DCC",
+    "id": "TE",
+    "tipo": "Teó.",
+    "vagas": 49,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "20:55",
+        "fim": "22:35"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": [
+      "Pedro Henrique Silva Souza",
+      "Barros"
+    ]
+  },
+  {
+    "codigo": "DCC203",
+    "titulo": "PROGRAMAÇÃO E DESENVOLVIMENTO DE SOFTWARE I",
+    "ch": 60,
+    "demandantes": "ESTATÍSTICA, ENGENHARIA ELÉTRICA",
+    "oft": "DCC",
+    "id": "TA1",
+    "tipo": "Teó.",
+    "vagas": 101,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Leonardo Barbosa E",
+      "Oliveira"
+    ]
+  },
+  {
+    "codigo": "DCC204",
+    "titulo": "PROGRAMAÇÃO E DESENVOLVIMENTO DE SOFTWARE II",
+    "ch": 60,
+    "demandantes": "ESTATÍSTICA, ENGENHARIA ELÉTRICA",
+    "oft": "DCC",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 70,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Fernando Magno Quintao",
+      "Pereira"
+    ]
+  },
+  {
+    "codigo": "DCC603",
+    "titulo": "ENGENHARIA DE SOFTWARE",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, MATEMÁTICA COMPUTACIONAL, SISTEMAS DE INFORMAÇÃO e outros",
+    "oft": "DCC",
+    "id": "TN",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "14:55",
+        "fim": "16:35"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Marco Tulio De Oliveira",
+      "Valente"
+    ]
+  },
+  {
+    "codigo": "DCC605",
+    "titulo": "SISTEMAS OPERACIONAIS",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, MATEMÁTICA COMPUTACIONAL, SISTEMAS DE INFORMAÇÃO e outros",
+    "oft": "DCC",
+    "id": "TM",
+    "tipo": "Teó.",
+    "vagas": 61,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "14:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "George Luiz Medeiros",
+      "Teodoro"
+    ]
+  },
+  {
+    "codigo": "DCC605",
+    "titulo": "SISTEMAS OPERACIONAIS",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, MATEMÁTICA COMPUTACIONAL, SISTEMAS DE INFORMAÇÃO e outros",
+    "oft": "DCC",
+    "id": "TZ",
+    "tipo": "Teó.",
+    "vagas": 56,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "17:00",
+        "fim": "18:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "17:00",
+        "fim": "18:40"
+      }
+    ],
+    "professores": [
+      "Italo Fernando Scota Cunha"
+    ]
+  },
+  {
+    "codigo": "DCP021",
+    "titulo": "INTRODUÇÃO A TEORIA DEMOCRÁTICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA CIVIL, ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE SISTEMAS e outros",
+    "oft": "DCP",
+    "id": "TG",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "07:30",
+        "fim": "11:10"
+      }
+    ],
+    "professores": [
+      "Magna Maria Inacio"
+    ]
+  },
+  {
+    "codigo": "DCP021",
+    "titulo": "INTRODUÇÃO A TEORIA DEMOCRÁTICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE SISTEMAS, ENGENHARIA ELÉTRICA e outros",
+    "oft": "DCP",
+    "id": "TR",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "19:00",
+        "fim": "22:30"
+      }
+    ],
+    "professores": [
+      "Marcus Abilio Gomes",
+      "Pereira"
+    ]
+  },
+  {
+    "codigo": "DCP023",
+    "titulo": "ESTADO MODERNO E CAPITALISMO",
+    "ch": 60,
+    "demandantes": "FARMÁCIA, CIÊNCIAS ECONÔMICAS, RELAÇÕES ECON.INTERNACIONAIS e outros",
+    "oft": "DCP",
+    "id": "TC",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "09:30",
+        "fim": "11:10"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "09:30",
+        "fim": "11:10"
+      }
+    ],
+    "professores": [
+      "Juarez Rocha Guimaraes"
+    ]
+  },
+  {
+    "codigo": "DCP023",
+    "titulo": "ESTADO MODERNO E CAPITALISMO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA ELÉTRICA, FARMÁCIA e outros",
+    "oft": "DCP",
+    "id": "TN",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "19:00",
+        "fim": "20:40"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": [
+      "Eduardo Meira Zauli"
+    ]
+  },
+  {
+    "codigo": "DCP023",
+    "titulo": "ESTADO MODERNO E CAPITALISMO",
+    "ch": 60,
+    "demandantes": "CIÊNCIAS ECONÔMICAS, RELAÇÕES ECON.INTERNACIONAIS, ENGENHARIA CIVIL e outros",
+    "oft": "DCP",
+    "id": "TT",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "11:10"
+      }
+    ],
+    "professores": [
+      "Eduardo Meira Zauli"
+    ]
+  },
+  {
+    "codigo": "ECN075",
+    "titulo": "ECONOMIA PARA ENGENHARIA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA MECÂNICA, ENGENHARIA AMBIENTAL, ENGENHARIA ELÉTRICA e outros",
+    "oft": "ECN",
+    "id": "TE4",
+    "tipo": "Teó.",
+    "vagas": 100,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Sibelle Cornelio Diniz"
+    ]
+  },
+  {
+    "codigo": "EEE001",
+    "titulo": "INTRODUCAO A ENGENHARIA ELETRICA",
+    "ch": 15,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TEEE",
+    "tipo": "Teó.",
+    "vagas": 66,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "10:15"
+      }
+    ],
+    "professores": [
+      "Hilton De Oliveira Mota"
+    ]
+  },
+  {
+    "codigo": "EEE007",
+    "titulo": "TOPICOS EM ENGENHARIA ELETRICA A - Programação Avançada de CLPs",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 2,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "16:50",
+        "fim": "18:30"
+      }
+    ],
+    "professores": [
+      "Luiz Themystokliz Sanctos",
+      "Mendes"
+    ]
+  },
+  {
+    "codigo": "EEE007",
+    "titulo": "TOPICOS EM ENGENHARIA ELETRICA A - Descobertas de Engenharia Elétrica que moldaram a Sociedade Contemporânea",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TTD",
+    "tipo": "Teó.",
+    "vagas": 20,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": [
+      "Jaime Arturo Ramirez"
+    ]
+  },
+  {
+    "codigo": "EEE009",
+    "titulo": "TOPICOS EM ENGENHARIA ELETRICA C - Processamento Digital de Imagens",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TEE",
+    "tipo": "Teó.",
+    "vagas": 20,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Danilo Barbosa Melges"
+    ]
+  },
+  {
+    "codigo": "EEE009",
+    "titulo": "TOPICOS EM ENGENHARIA ELETRICA C - Veículos Elétricos e Híbridos",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TH",
+    "tipo": "Teó.",
+    "vagas": 20,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "17:00",
+        "fim": "18:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "17:00",
+        "fim": "18:40"
+      }
+    ],
+    "professores": [
+      "Braz De Jesus Cardoso",
+      "Filho",
+      "Fabricio Jose Pacheco",
+      "Pujatti"
+    ]
+  },
+  {
+    "codigo": "EEE009",
+    "titulo": "TOPICOS EM ENGENHARIA ELETRICA C - Controle em Tempo Real usando DSPs",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TI",
+    "tipo": "Teó.",
+    "vagas": 8,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "10:50"
+      }
+    ],
+    "professores": [
+      "Gabriel Azevedo Fogli"
+    ]
+  },
+  {
+    "codigo": "EEE009",
+    "titulo": "TOPICOS EM ENGENHARIA ELETRICA C - Fundamentos de Veículos Autônomos",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TL",
+    "tipo": "Teó.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "19:00",
+        "fim": "20:40"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": [
+      "Leonardo Amaral Mozelli",
+      "Armando Alves Neto"
+    ]
+  },
+  {
+    "codigo": "EEE009",
+    "titulo": "TOPICOS EM ENGENHARIA ELETRICA C - Telecomunicações em Smart Grids",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TM",
+    "tipo": "Teó.",
+    "vagas": 20,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Luciano De Errico"
+    ]
+  },
+  {
+    "codigo": "EEE009",
+    "titulo": "TOPICOS EM ENGENHARIA ELETRICA C - Sistemas Fotovoltaicos Conectados à Rede Elétrica: Fundamentos e Projeto de Sistemas de Micro e Minigeração Distribuída",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TN",
+    "tipo": "Teó.",
+    "vagas": 16,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "13:00",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Joao Marcus Soares",
+      "Callegari"
+    ]
+  },
+  {
+    "codigo": "EEE009",
+    "titulo": "TOPICOS EM ENGENHARIA ELETRICA C - Oficina de Projetos Empreendedorismo e Inovação",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TOPEI",
+    "tipo": "Teó.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "17:00",
+        "fim": "18:40"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "17:00",
+        "fim": "18:40"
+      }
+    ],
+    "professores": [
+      "Hermes Aguiar Magalhaes"
+    ]
+  },
+  {
+    "codigo": "EEE009",
+    "titulo": "TOPICOS EM ENGENHARIA ELETRICA C - Fundamentos e Aplicações de Sistemas Ópticos",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TTEE",
+    "tipo": "Teó.",
+    "vagas": 0,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "15:00",
+        "fim": "16:40"
+      },
+      {
+        "dia": "Sex",
+        "inicio": "15:00",
+        "fim": "16:40"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "EEE021",
+    "titulo": "INTRODUCAO AO PROJETO DE ENGENHARIA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TTEEE",
+    "tipo": "Teó.",
+    "vagas": 77,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "10:25",
+        "fim": "12:05"
+      }
+    ],
+    "professores": [
+      "Hani Camille Yehia"
+    ]
+  },
+  {
+    "codigo": "EEE022",
+    "titulo": "GESTAO DE PROJETOS TECNOLOGICOS",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TPCB",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "15:45",
+        "fim": "17:25"
+      }
+    ],
+    "professores": [
+      "Adriano Vilela Barbosa"
+    ]
+  },
+  {
+    "codigo": "EEE022",
+    "titulo": "GESTAO DE PROJETOS TECNOLOGICOS",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TPCC",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Adriano Vilela Barbosa"
+    ]
+  },
+  {
+    "codigo": "EEE023",
+    "titulo": "TRABALHO DE CONCLUSAO DE CURSO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TTCC",
+    "tipo": "T/P.",
+    "vagas": 60,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Renan Fernandes Kozan"
+    ]
+  },
+  {
+    "codigo": "EEE025",
+    "titulo": "INSTRUMENTAÇÃO BIOMÉDICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE SISTEMAS, ENGENHARIA DE CONTROLE E AUTOMAÇÃO",
+    "oft": "ELE",
+    "id": "TTA",
+    "tipo": "Teó.",
+    "vagas": 55,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "14:40"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Renan Fernandes Kozan"
+    ]
+  },
+  {
+    "codigo": "EEE026",
+    "titulo": "PROJETO DE SISTEMAS EMBUTIDOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE CONTROLE E AUTOMAÇÃO",
+    "oft": "ELE",
+    "id": "TTTA",
+    "tipo": "Teó.",
+    "vagas": 35,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "17:00",
+        "fim": "18:40"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "17:00",
+        "fim": "18:40"
+      }
+    ],
+    "professores": [
+      "Diogenes Cecilio Da Silva",
+      "Junior"
+    ]
+  },
+  {
+    "codigo": "EEE044",
+    "titulo": "ESTAGIO CURRICULAR",
+    "ch": 195,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TTEE",
+    "tipo": "T/P.",
+    "vagas": 60,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "08:20",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Wadaed Uturbey Da Costa"
+    ]
+  },
+  {
+    "codigo": "ELE001",
+    "titulo": "ELETROMAGNETISMO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "A",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Fernando Henrique Silveira"
+    ]
+  },
+  {
+    "codigo": "ELE001",
+    "titulo": "ELETROMAGNETISMO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "B",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Elson Jose Da Silva"
+    ]
+  },
+  {
+    "codigo": "ELE028",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Ivan Jose Da Silva Lopes"
+    ]
+  },
+  {
+    "codigo": "ELE028",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L2",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Ivan Jose Da Silva Lopes"
+    ]
+  },
+  {
+    "codigo": "ELE028",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L3",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Danilo Barbosa Melges"
+    ]
+  },
+  {
+    "codigo": "ELE028",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L4",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Renan Fernandes Kozan"
+    ]
+  },
+  {
+    "codigo": "ELE028",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PP6",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Carlos Ermidio Ferreira",
+      "Caetano"
+    ]
+  },
+  {
+    "codigo": "ELE029",
+    "titulo": "SISTEMAS DE MEDICAO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 14,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Renato Zanetti"
+    ]
+  },
+  {
+    "codigo": "ELE029",
+    "titulo": "SISTEMAS DE MEDICAO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L2",
+    "tipo": "Prá.",
+    "vagas": 14,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Hilton De Oliveira Mota"
+    ]
+  },
+  {
+    "codigo": "ELE029",
+    "titulo": "SISTEMAS DE MEDICAO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L3",
+    "tipo": "Prá.",
+    "vagas": 14,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Renato Zanetti"
+    ]
+  },
+  {
+    "codigo": "ELE029",
+    "titulo": "SISTEMAS DE MEDICAO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PL4",
+    "tipo": "Prá.",
+    "vagas": 14,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Renato Zanetti"
+    ]
+  },
+  {
+    "codigo": "ELE029",
+    "titulo": "SISTEMAS DE MEDICAO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 56,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Hilton De Oliveira Mota"
+    ]
+  },
+  {
+    "codigo": "ELE031",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRICOS II",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Rogerio Rodrigues Lima"
+    ]
+  },
+  {
+    "codigo": "ELE031",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRICOS II",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L2",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Amanda Andreatta",
+      "Campolina Moraes"
+    ]
+  },
+  {
+    "codigo": "ELE031",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRICOS II",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L3",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Homero Nogueira",
+      "Guimaraes"
+    ]
+  },
+  {
+    "codigo": "ELE031",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRICOS II",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L4",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Homero Nogueira",
+      "Guimaraes"
+    ]
+  },
+  {
+    "codigo": "ELE031",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRICOS II",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PL6",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Amanda Andreatta",
+      "Campolina Moraes"
+    ]
+  },
+  {
+    "codigo": "ELE032",
+    "titulo": "TEORIA DOS MATERIAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "B",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Davies William De Lima",
+      "Monteiro"
+    ]
+  },
+  {
+    "codigo": "ELE033",
+    "titulo": "CIRCUITOS POLIFÁSICOS E MAGNÉTICOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "A",
+    "tipo": "Teó.",
+    "vagas": 48,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Alberto Resende De Conti"
+    ]
+  },
+  {
+    "codigo": "ELE033",
+    "titulo": "CIRCUITOS POLIFÁSICOS E MAGNÉTICOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Danilo Iglesias Brandao"
+    ]
+  },
+  {
+    "codigo": "ELE033",
+    "titulo": "CIRCUITOS POLIFÁSICOS E MAGNÉTICOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L4",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Danilo Iglesias Brandao"
+    ]
+  },
+  {
+    "codigo": "ELE033",
+    "titulo": "CIRCUITOS POLIFÁSICOS E MAGNÉTICOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PL2",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Danilo Iglesias Brandao"
+    ]
+  },
+  {
+    "codigo": "ELE033",
+    "titulo": "CIRCUITOS POLIFÁSICOS E MAGNÉTICOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PL3",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Danilo Iglesias Brandao"
+    ]
+  },
+  {
+    "codigo": "ELE034",
+    "titulo": "CONVERSAO DA ENERGIA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "A",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Braz De Jesus Cardoso",
+      "Filho"
+    ]
+  },
+  {
+    "codigo": "ELE034",
+    "titulo": "CONVERSAO DA ENERGIA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TB",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Rodrigo Rodrigues Bastos"
+    ]
+  },
+  {
+    "codigo": "ELE035",
+    "titulo": "LABORATORIO DE CONVERSAO DA ENERGIA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 9,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Victor Flores Mendes"
+    ]
+  },
+  {
+    "codigo": "ELE035",
+    "titulo": "LABORATORIO DE CONVERSAO DA ENERGIA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L2",
+    "tipo": "Prá.",
+    "vagas": 9,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Victor Flores Mendes"
+    ]
+  },
+  {
+    "codigo": "ELE035",
+    "titulo": "LABORATORIO DE CONVERSAO DA ENERGIA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L3",
+    "tipo": "Prá.",
+    "vagas": 9,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Thales Alexandre Carvalho",
+      "Maia"
+    ]
+  },
+  {
+    "codigo": "ELE035",
+    "titulo": "LABORATORIO DE CONVERSAO DA ENERGIA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L4",
+    "tipo": "Prá.",
+    "vagas": 0,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ELE035",
+    "titulo": "LABORATORIO DE CONVERSAO DA ENERGIA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PL5",
+    "tipo": "Prá.",
+    "vagas": 9,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "16:50",
+        "fim": "18:30"
+      }
+    ],
+    "professores": [
+      "Sidelmo Magalhaes Silva"
+    ]
+  },
+  {
+    "codigo": "ELE037",
+    "titulo": "OTIMIZACAO",
+    "ch": 60,
+    "demandantes": "ESTATÍSTICA, ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TTA",
+    "tipo": "Teó.",
+    "vagas": 24,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "14:55",
+        "fim": "16:35"
+      },
+      {
+        "dia": "Sex",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Rodney Rezende Saldanha"
+    ]
+  },
+  {
+    "codigo": "ELE039",
+    "titulo": "ACIONAMENTOS ELETRICOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE CONTROLE E AUTOMAÇÃO",
+    "oft": "ELE",
+    "id": "TTA",
+    "tipo": "Teó.",
+    "vagas": 33,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "17:00",
+        "fim": "18:40"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "17:00",
+        "fim": "18:40"
+      }
+    ],
+    "professores": [
+      "Sidelmo Magalhaes Silva"
+    ]
+  },
+  {
+    "codigo": "ELE040",
+    "titulo": "LABORATORIO DE ACIONAMENTOS ELETRICOS",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 0,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Rodrigo Rodrigues Bastos"
+    ]
+  },
+  {
+    "codigo": "ELE040",
+    "titulo": "LABORATORIO DE ACIONAMENTOS ELETRICOS",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "L2",
+    "tipo": "Prá.",
+    "vagas": 8,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "10:00"
+      }
+    ],
+    "professores": [
+      "Rodrigo Rodrigues Bastos"
+    ]
+  },
+  {
+    "codigo": "ELE042",
+    "titulo": "PROCESSAMENTOS DE SINAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "A",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Hilton De Oliveira Mota"
+    ]
+  },
+  {
+    "codigo": "ELE042",
+    "titulo": "PROCESSAMENTOS DE SINAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TB",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "19:00",
+        "fim": "22:35"
+      }
+    ],
+    "professores": [
+      "Homero Nogueira",
+      "Guimaraes"
+    ]
+  },
+  {
+    "codigo": "ELE043",
+    "titulo": "COMPATIBILIDADE ELETROMAGNÉTICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE SISTEMAS",
+    "oft": "ELE",
+    "id": "PTL1",
+    "tipo": "Prá.",
+    "vagas": 8,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Glassio Costa De Miranda"
+    ]
+  },
+  {
+    "codigo": "ELE043",
+    "titulo": "COMPATIBILIDADE ELETROMAGNÉTICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE SISTEMAS, ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PTL2",
+    "tipo": "Prá.",
+    "vagas": 8,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Glassio Costa De Miranda"
+    ]
+  },
+  {
+    "codigo": "ELE043",
+    "titulo": "COMPATIBILIDADE ELETROMAGNÉTICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE SISTEMAS, ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PTL3",
+    "tipo": "Prá.",
+    "vagas": 8,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Glassio Costa De Miranda"
+    ]
+  },
+  {
+    "codigo": "ELE043",
+    "titulo": "COMPATIBILIDADE ELETROMAGNÉTICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE SISTEMAS, ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TTTC",
+    "tipo": "Teó.",
+    "vagas": 24,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Glassio Costa De Miranda"
+    ]
+  },
+  {
+    "codigo": "ELE046",
+    "titulo": "QUALIDADE DA ENERGIA ELÉTRICA",
+    "ch": 45,
+    "demandantes": "ENGENHARIA DE SISTEMAS, ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TTTE",
+    "tipo": "Teó.",
+    "vagas": 30,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "09:25",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Glassio Costa De Miranda"
+    ]
+  },
+  {
+    "codigo": "ELE049",
+    "titulo": "ANÁLISE DE SISTEMAS ELÉTRICOS POTÊNCIA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE SISTEMAS, ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TTTA",
+    "tipo": "Teó.",
+    "vagas": 35,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Maria Helena Murta Vale"
+    ]
+  },
+  {
+    "codigo": "ELE050",
+    "titulo": "TRANSITORIOS EM SISTEMAS DE ENERGIA ELETRICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TEE",
+    "tipo": "Teó.",
+    "vagas": 30,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "10:15",
+        "fim": "11:55"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Wallace Do Couto",
+      "Boaventura"
+    ]
+  },
+  {
+    "codigo": "ELE053",
+    "titulo": "ESTABILIDADE DE SISTEMA DE ENERGIA ELETRICA",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TEE",
+    "tipo": "Teó.",
+    "vagas": 20,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Wadaed Uturbey Da Costa"
+    ]
+  },
+  {
+    "codigo": "ELE054",
+    "titulo": "INSTALACOES ELETRICAS RESIDENCIAIS E PREDIAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE CONTROLE E AUTOMAÇÃO",
+    "oft": "ELE",
+    "id": "PPL1",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Flavio Hara"
+    ]
+  },
+  {
+    "codigo": "ELE054",
+    "titulo": "INSTALACOES ELETRICAS RESIDENCIAIS E PREDIAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE CONTROLE E AUTOMAÇÃO",
+    "oft": "ELE",
+    "id": "PPL2",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Flavio Hara"
+    ]
+  },
+  {
+    "codigo": "ELE054",
+    "titulo": "INSTALACOES ELETRICAS RESIDENCIAIS E PREDIAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE CONTROLE E AUTOMAÇÃO",
+    "oft": "ELE",
+    "id": "TTEC",
+    "tipo": "Teó.",
+    "vagas": 24,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Flavio Hara"
+    ]
+  },
+  {
+    "codigo": "ELE056",
+    "titulo": "PROTECAO DIGITAL DE SISTEMAS ELETRICOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TEE",
+    "tipo": "Teó.",
+    "vagas": 36,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Joao Ricardo Da Mata",
+      "Soares De Souza"
+    ]
+  },
+  {
+    "codigo": "ELE057",
+    "titulo": "SUPERVISÃO E CONTROLE DE SISTEMAS DE ENERGIA ELÉTRICA",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE SISTEMAS",
+    "oft": "ELE",
+    "id": "TTEE",
+    "tipo": "Teó.",
+    "vagas": 25,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Maria Helena Murta Vale"
+    ]
+  },
+  {
+    "codigo": "ELE062",
+    "titulo": "DISTRIBUIÇÃO DE ENERGIA ELÉTRICA",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE SISTEMAS",
+    "oft": "ELE",
+    "id": "TTTA",
+    "tipo": "Teó.",
+    "vagas": 30,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "10:00"
+      }
+    ],
+    "professores": [
+      "Joao Ricardo Da Mata",
+      "Soares De Souza"
+    ]
+  },
+  {
+    "codigo": "ELE064",
+    "titulo": "ANALISE DE CIRCUITOS ELETRICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "A",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Carlos Ermidio Ferreira",
+      "Caetano"
+    ]
+  },
+  {
+    "codigo": "ELE064",
+    "titulo": "ANALISE DE CIRCUITOS ELETRICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "C",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Luciana Pedrosa Salles"
+    ]
+  },
+  {
+    "codigo": "ELE065",
+    "titulo": "ANALISE DE CIRCUITOS ELETRICOS II",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "A",
+    "tipo": "Teó.",
+    "vagas": 53,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Alberto Resende De Conti"
+    ]
+  },
+  {
+    "codigo": "ELE066",
+    "titulo": "ANALISE DE CIRCUITOS ELETRICOS III",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "D",
+    "tipo": "Teó.",
+    "vagas": 52,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "10:25",
+        "fim": "12:05"
+      }
+    ],
+    "professores": [
+      "Joao Ricardo Da Mata",
+      "Soares De Souza"
+    ]
+  },
+  {
+    "codigo": "ELE095",
+    "titulo": "DESCARGAS ATMOSFERICAS E PROTECAO ELETRICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TEE",
+    "tipo": "Teó.",
+    "vagas": 20,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "08:20",
+        "fim": "10:00"
+      },
+      {
+        "dia": "Sex",
+        "inicio": "10:15",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Silverio Visacro Filho"
+    ]
+  },
+  {
+    "codigo": "ELE614",
+    "titulo": "TECNICAS DE ALTA TENSAO",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TEE",
+    "tipo": "T/P.",
+    "vagas": 20,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Ivan Jose Da Silva Lopes"
+    ]
+  },
+  {
+    "codigo": "ELE618",
+    "titulo": "SISTEMAS ELETRICOS INDUSTRIAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PL1",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "15:45",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Thales Alexandre Carvalho",
+      "Maia"
+    ]
+  },
+  {
+    "codigo": "ELE618",
+    "titulo": "SISTEMAS ELETRICOS INDUSTRIAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "15:45"
+      }
+    ],
+    "professores": [
+      "Thales Alexandre Carvalho",
+      "Maia"
+    ]
+  },
+  {
+    "codigo": "ELT013",
+    "titulo": "CONTROLE DIGITAL",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "A01",
+    "tipo": "Teó.",
+    "vagas": 30,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "14:55",
+        "fim": "16:35"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "16:50",
+        "fim": "18:30"
+      }
+    ],
+    "professores": [
+      "Leonardo Amaral Mozelli"
+    ]
+  },
+  {
+    "codigo": "ELT014",
+    "titulo": "LABORATÓRIO DE CONTROLE E AUTOMAÇÃO I",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PELE",
+    "tipo": "Prá.",
+    "vagas": 8,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "14:55",
+        "fim": "18:30"
+      }
+    ],
+    "professores": [
+      "Leonardo Antonio Borges",
+      "Torres",
+      "Victor Costa Da Silva",
+      "Campos"
+    ]
+  },
+  {
+    "codigo": "ELT016",
+    "titulo": "TÉCNICAS DE MODELAGEM DE SISTEMAS DINÂMICOS",
+    "ch": 30,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE SISTEMAS, ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TTAES",
+    "tipo": "Teó.",
+    "vagas": 15,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": [
+      "Luis Antonio Aguirre"
+    ]
+  },
+  {
+    "codigo": "ELT029",
+    "titulo": "LABORATORIO DE SISTEMAS DIGITAIS",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Ricardo De Oliveira Duarte"
+    ]
+  },
+  {
+    "codigo": "ELT029",
+    "titulo": "LABORATORIO DE SISTEMAS DIGITAIS",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L2",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Ricardo De Oliveira Duarte"
+    ]
+  },
+  {
+    "codigo": "ELT029",
+    "titulo": "LABORATORIO DE SISTEMAS DIGITAIS",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L3",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Jhonattan Cordoba Ramirez"
+    ]
+  },
+  {
+    "codigo": "ELT029",
+    "titulo": "LABORATORIO DE SISTEMAS DIGITAIS",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PE4",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Vitor Angelo Maria Ferreira",
+      "Torres"
+    ]
+  },
+  {
+    "codigo": "ELT035",
+    "titulo": "CONTROLE DE SISTEMAS LINEARES",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "A1",
+    "tipo": "Teó.",
+    "vagas": 60,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Reinaldo Martinez Palhares"
+    ]
+  },
+  {
+    "codigo": "ELT036",
+    "titulo": "FUNDAMENTOS DE REDES DE COMUNICACAO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 25,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Luciano De Errico"
+    ]
+  },
+  {
+    "codigo": "ELT040",
+    "titulo": "ELETRONICA DE POTENCIA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "A",
+    "tipo": "Teó.",
+    "vagas": 32,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Seg",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Lenin Martins Ferreira",
+      "Morais"
+    ]
+  },
+  {
+    "codigo": "ELT042",
+    "titulo": "LABORATORIO DE ELETRONICA DE POTENCIA",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 8,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Lenin Martins Ferreira",
+      "Morais"
+    ]
+  },
+  {
+    "codigo": "ELT042",
+    "titulo": "LABORATORIO DE ELETRONICA DE POTENCIA",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L2",
+    "tipo": "Prá.",
+    "vagas": 8,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:55"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ELT046",
+    "titulo": "ANTENAS",
+    "ch": 75,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PL1",
+    "tipo": "Prá.",
+    "vagas": 20,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "10:15",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Fernando Jose Da Silva",
+      "Moreira"
+    ]
+  },
+  {
+    "codigo": "ELT046",
+    "titulo": "ANTENAS",
+    "ch": 75,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 20,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "10:00"
+      }
+    ],
+    "professores": [
+      "Fernando Jose Da Silva",
+      "Moreira"
+    ]
+  },
+  {
+    "codigo": "ELT084",
+    "titulo": "DISPOSITIVOS E CIRCUITOS ELETRONICOS BASICOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "B",
+    "tipo": "Teó.",
+    "vagas": 55,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Marcos Antonio Severo",
+      "Mendes"
+    ]
+  },
+  {
+    "codigo": "ELT085",
+    "titulo": "CIRCUITOS ELETRONICOS ANALOGICOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "A",
+    "tipo": "Teó.",
+    "vagas": 55,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Thiago Ribeiro De Oliveira"
+    ]
+  },
+  {
+    "codigo": "ELT086",
+    "titulo": "TEORIA DE COMUNICACOES",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "B",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Cassio Goncalves Do Rego"
+    ]
+  },
+  {
+    "codigo": "ELT087",
+    "titulo": "LABORATORIO DE COMUNICACOES",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Andrea Chiuchiarelli"
+    ]
+  },
+  {
+    "codigo": "ELT087",
+    "titulo": "LABORATORIO DE COMUNICACOES",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L2",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Fernando Jose Da Silva",
+      "Moreira"
+    ]
+  },
+  {
+    "codigo": "ELT087",
+    "titulo": "LABORATORIO DE COMUNICACOES",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L3",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Andrea Chiuchiarelli"
+    ]
+  },
+  {
+    "codigo": "ELT087",
+    "titulo": "LABORATORIO DE COMUNICACOES",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L4",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Cassio Goncalves Do Rego"
+    ]
+  },
+  {
+    "codigo": "ELT088",
+    "titulo": "ANALISE DE SISTEMAS DINAMICOS LINEARES",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "A",
+    "tipo": "Teó.",
+    "vagas": 61,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Andrea Chiuchiarelli"
+    ]
+  },
+  {
+    "codigo": "ELT088",
+    "titulo": "ANALISE DE SISTEMAS DINAMICOS LINEARES",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE COMPUTAÇÃO, ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TBTTN",
+    "tipo": "Teó.",
+    "vagas": 70,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "16:50",
+        "fim": "18:30"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Eduardo Mazoni Andrade",
+      "Marcal Mendes"
+    ]
+  },
+  {
+    "codigo": "ELT089",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRONICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Tomas Perpetuo Correa"
+    ]
+  },
+  {
+    "codigo": "ELT089",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRONICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L2",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Dener Augusto De Lisboa",
+      "Brandao"
+    ]
+  },
+  {
+    "codigo": "ELT089",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRONICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L3",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Marcos Antonio Severo",
+      "Mendes"
+    ]
+  },
+  {
+    "codigo": "ELT089",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRONICOS I",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L4",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Marcos Antonio Severo",
+      "Mendes"
+    ]
+  },
+  {
+    "codigo": "ELT090",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRONICOS II",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L1",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Gabriel Azevedo Fogli"
+    ]
+  },
+  {
+    "codigo": "ELT090",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRONICOS II",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L2",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Tomas Perpetuo Correa"
+    ]
+  },
+  {
+    "codigo": "ELT090",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRONICOS II",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L3",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Thiago Ribeiro De Oliveira"
+    ]
+  },
+  {
+    "codigo": "ELT090",
+    "titulo": "LABORATORIO DE CIRCUITOS ELETRONICOS II",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "L4",
+    "tipo": "Prá.",
+    "vagas": 12,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Thiago Ribeiro De Oliveira"
+    ]
+  },
+  {
+    "codigo": "ELT095",
+    "titulo": "PROJETOS COM AMPLIFICADORES OPERACIONAIS E CIRCUITOS ELETRONICOS ANALOGICOS",
+    "ch": 45,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TTAB",
+    "tipo": "Teó.",
+    "vagas": 18,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "15:30"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ELT123",
+    "titulo": "ARQUITETURA E ORGANIZAÇÃO DE COMPUTADORES",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 55,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Jhonattan Cordoba Ramirez"
+    ]
+  },
+  {
+    "codigo": "ELT124",
+    "titulo": "SISTEMAS DIGITAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 67,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Adriano Vilela Barbosa"
+    ]
+  },
+  {
+    "codigo": "ELT130",
+    "titulo": "TÉCNICAS DE CONTROLE DE PROCESSOS INDUSTRIAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "T1",
+    "tipo": "Teó.",
+    "vagas": 8,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "16:50",
+        "fim": "18:30"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ELT130",
+    "titulo": "TÉCNICAS DE CONTROLE DE PROCESSOS INDUSTRIAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "T2",
+    "tipo": "Teó.",
+    "vagas": 8,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "20:55",
+        "fim": "22:35"
+      },
+      {
+        "dia": "Seg",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ELT131",
+    "titulo": "REDES NEURAIS ARTIFICIAIS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TC",
+    "tipo": "Teó.",
+    "vagas": 10,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Antonio De Padua Braga"
+    ]
+  },
+  {
+    "codigo": "ELT135",
+    "titulo": "INTRODUÇÃO AO RECONHECIMENTO DE PADRÕES",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE SISTEMAS, ENGENHARIA DE CONTROLE E AUTOMAÇÃO",
+    "oft": "ELT",
+    "id": "TTABI",
+    "tipo": "Teó.",
+    "vagas": 27,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "16:55",
+        "fim": "18:35"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "16:55",
+        "fim": "18:35"
+      }
+    ],
+    "professores": [
+      "Frederico Gualberto",
+      "Ferreira Coelho",
+      "Antonio De Padua Braga"
+    ]
+  },
+  {
+    "codigo": "ELT619",
+    "titulo": "MULTIMÍDIA SOBRE IP - -",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 16,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Luciano De Errico",
+      "Hani Camille Yehia"
+    ]
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Modelagem Eletromagnética para Sistemas Elétricos de Potência",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P10",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "16:30"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Otimização Multiobjetivo",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P11",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "17:00",
+        "fim": "20:35"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tóp. Esp. em Eng. de Computação e Telecomunicações: Planejamento e Análise de Experimentos",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P12",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "17:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Engenharia de Potência: Operação de Mercados de Energia Elétrica",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P14",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "08:20",
+        "fim": "11:55"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Otimização em Engenharia Elétrica",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P16",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "11:05"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Conversores Estáticos Trifásicos de Média Tensão",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P17",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:30",
+        "fim": "17:10"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Simulação de Sistemas Dinâmicos a Eventos Discretos",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P18",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "14:55",
+        "fim": "18:30"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Introdução à Inteligência Computacional",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P19",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "16:30"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Análise de Redes Elétricas no Domínio do Tempo",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P2",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "17:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Análise de Redes Elétricas no Domínio da Frequência",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P22",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "16:30"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Engenharia de Computação e Telecomunicações: System-on-chip (Processadores e Lógica Programável)",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "P25",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "14:55",
+        "fim": "18:35"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Sinais e Sistemas: Robótica Probabilística",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P27",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "16:30"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Engenharia de Computação e Telecomunicações: Multimídia sobre IP",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "P29",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "11:05"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Métodos de Elementos Finitos",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P3",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "16:30"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Engenharia de Computação e Telecomunicações: Segurança de Hardware",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "P30",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "13:00",
+        "fim": "16:35"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Engenharia de Potência: Sistemas de Energia Ininterrupta",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "P5",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "07:30",
+        "fim": "11:05"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Introdução aos Processos Estocásticos",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "P6",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "15:00",
+        "fim": "16:40"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Redes Neurais Artificiais: Teoria e Aplicações",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "P7",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "16:30"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Dinâmica de Motores Elétricos",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "P9",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "08:00",
+        "fim": "11:40"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Caracterização de Canais de Rádio",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PB",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Descargas Atmosféricas e Proteção Elétrica",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PC",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "10:00",
+        "fim": "12:00"
+      },
+      {
+        "dia": "Sex",
+        "inicio": "08:00",
+        "fim": "10:00"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Sinais e Sistemas: Introduction To Generative AI",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PD",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "17:00",
+        "fim": "18:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "17:00",
+        "fim": "18:40"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Fundamentos do Controle Robusto Via Otimização",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PE",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "16:35"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tóp. Esp. em Eng. de Computação e Telecomunicações: Sinais de microondas em campo próximo: imagens, sensores e aplicações inovadoras",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PK",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "14:00",
+        "fim": "15:50"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "14:00",
+        "fim": "15:50"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Engenharia de Computação e Telecomunicações: Sistemas Ópticos Digitais para Telecomunicações",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PL",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "15:00",
+        "fim": "18:30"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Engenharia de Potência: Tecnologia de Fontes de Alimentação",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PN",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "08:20",
+        "fim": "11:40"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Sinais e Sistemas: Manipuladores Robóticos",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELE",
+    "id": "PP26",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "16:50",
+        "fim": "18:30"
+      },
+      {
+        "dia": "Seg",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Sinais e Sistemas: Técnicas de Controle Não Linear",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PT",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "14:40",
+        "fim": "18:00"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Tópicos Especiais em Sinais e Sistemas: Dinâmica e Controle de Robôs",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PU",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "14:00",
+        "fim": "17:40"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG030",
+    "titulo": "ESTUDOS AVANCADOS - PÓS-GRADUAÇÃO - Análise de Antenas",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "PX",
+    "tipo": "Prá.",
+    "vagas": 5,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": []
+  },
+  {
+    "codigo": "ENG258",
+    "titulo": "TÓPICOS EM GRANDES DESAFIOS DA ENGENHARIA II - Ética e Sustentabilidade no Exercício da Engenharia",
+    "ch": 30,
+    "demandantes": "ENGENHARIA AEROESPACIAL, ENGENHARIA AMBIENTAL, ENGENHARIA CIVIL e outros",
+    "oft": "ELT",
+    "id": "TGCSP",
+    "tipo": "Teó.",
+    "vagas": 0,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "09:00",
+        "fim": "11:30"
+      }
+    ],
+    "professores": [
+      "Maria Teresa Paulino",
+      "Aguilar",
+      "Dimas Alberto Gazolla",
+      "Palhares"
+    ]
+  },
+  {
+    "codigo": "ENG260",
+    "titulo": "TÓPICOS EM GRANDES DESAFIOS DA ENGENHARIA IV - Imersão Acadêmica",
+    "ch": 60,
+    "demandantes": "ENGENHARIA AEROESPACIAL, ENGENHARIA AMBIENTAL, ENGENHARIA CIVIL e outros",
+    "oft": "ELT",
+    "id": "TGCSP",
+    "tipo": "Teó.",
+    "vagas": 0,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "14:00",
+        "fim": "17:20"
+      }
+    ],
+    "professores": [
+      "Ana Liddy Cenni De Castro",
+      "Magalhaes",
+      "Carmela Maria Polito Braga"
+    ]
+  },
+  {
+    "codigo": "ENU005",
+    "titulo": "METODOLOGIA E MODELOS DE PLANEJAMENTO ENERGETICO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA AMBIENTAL, RADIOLOGIA",
+    "oft": "ENU",
+    "id": "TMM",
+    "tipo": "Teó.",
+    "vagas": 55,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Sonia Seger Pereira",
+      "Mercedes"
+    ]
+  },
+  {
+    "codigo": "ENU006",
+    "titulo": "FUNDAMENTOS DE ENERGIA NUCLEAR",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA, RADIOLOGIA, ENGENHARIA DE SISTEMAS",
+    "oft": "ENU",
+    "id": "TFENU",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:55"
+      }
+    ],
+    "professores": [
+      "Carlos Eduardo Velasquez",
+      "Cabrera"
+    ]
+  },
+  {
+    "codigo": "EPD001",
+    "titulo": "ORGANIZACAO INDUSTRIAL PARA ENGENHARIA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "EPD",
+    "id": "TD",
+    "tipo": "Teó.",
+    "vagas": 60,
+    "horarios": [],
+    "professores": [
+      "Raoni Guerra Lucas Rajao"
+    ]
+  },
+  {
+    "codigo": "EPD034",
+    "titulo": "SISTEMA DE DESENVOLVIMENTO DO PRODUTO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE PRODUÇÃO, ENGENHARIA ELÉTRICA, ENGENHARIA DE CONTROLE E AUTOMAÇÃO",
+    "oft": "EPD",
+    "id": "TTTTP",
+    "tipo": "Teó.",
+    "vagas": 66,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Rafael Augusto Seixas Reis",
+      "De Paula"
+    ]
+  },
+  {
+    "codigo": "EPD035",
+    "titulo": "PLANEJAMENTO DA PRODUCAO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE PRODUÇÃO, ENGENHARIA ELÉTRICA, ENGENHARIA DE CONTROLE E AUTOMAÇÃO",
+    "oft": "EPD",
+    "id": "TTTTP",
+    "tipo": "Teó.",
+    "vagas": 57,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Joao Flavio De Freitas",
+      "Almeida"
+    ]
+  },
+  {
+    "codigo": "EPD095",
+    "titulo": "FUNDAMENTOS DE ENGENHARIA ECONÔMICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA DE PRODUÇÃO, ENGENHARIA ELÉTRICA, ENGENHARIA AMBIENTAL e outros",
+    "oft": "EPD",
+    "id": "TTTTF",
+    "tipo": "Teó.",
+    "vagas": 70,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Anderson Laecio Galindo",
+      "Trindade"
+    ]
+  },
+  {
+    "codigo": "EQM044",
+    "titulo": "FENOMENOS DE TRANSPORTE",
+    "ch": 45,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "EQM",
+    "id": "C",
+    "tipo": "T/P.",
+    "vagas": 66,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "15:30"
+      }
+    ],
+    "professores": [
+      "Ricardo Geraldo De Sousa"
+    ]
+  },
+  {
+    "codigo": "EST032",
+    "titulo": "PROBABILIDADE",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "EST",
+    "id": "TM",
+    "tipo": "Teó.",
+    "vagas": 70,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "14:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Luiz Henrique Duczmal"
+    ]
+  },
+  {
+    "codigo": "FIL029",
+    "titulo": "INTRODUÇÃO A FILOSOFIA: FILOSOFIA DA CIÊNCIA E EPISTEMOLOGIA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, FARMÁCIA, FÍSICA e outros",
+    "oft": "FIL",
+    "id": "TI",
+    "tipo": "Teó.",
+    "vagas": 47,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "09:30",
+        "fim": "11:10"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "09:30",
+        "fim": "11:10"
+      }
+    ],
+    "professores": [
+      "Alberto Edmundo Fabricio",
+      "Canseco"
+    ]
+  },
+  {
+    "codigo": "FIL029",
+    "titulo": "INTRODUÇÃO A FILOSOFIA: FILOSOFIA DA CIÊNCIA E EPISTEMOLOGIA",
+    "ch": 60,
+    "demandantes": "FARMÁCIA, FÍSICA, ADMINISTRAÇÃO e outros",
+    "oft": "FIL",
+    "id": "TT",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "19:00",
+        "fim": "20:40"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": [
+      "Tulio Roberto Xavier De",
+      "Aguiar"
+    ]
+  },
+  {
+    "codigo": "FIS065",
+    "titulo": "FUNDAMENTOS DE MECANICA",
+    "ch": 60,
+    "demandantes": "QUÍMICA, ENGENHARIA AMBIENTAL, ENGENHARIA DE MINAS e outros",
+    "oft": "FIS",
+    "id": "TB1",
+    "tipo": "Teó.",
+    "vagas": 57,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Maria Ivonete Nogueira Da",
+      "Silva"
+    ]
+  },
+  {
+    "codigo": "FIS065",
+    "titulo": "FUNDAMENTOS DE MECANICA",
+    "ch": 60,
+    "demandantes": "QUÍMICA, ENGENHARIA AMBIENTAL, ENGENHARIA DE MINAS e outros",
+    "oft": "FIS",
+    "id": "TB2",
+    "tipo": "Teó.",
+    "vagas": 56,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Bonnie Romano Zaire"
+    ]
+  },
+  {
+    "codigo": "FIS065",
+    "titulo": "FUNDAMENTOS DE MECANICA",
+    "ch": 60,
+    "demandantes": "QUÍMICA, ENGENHARIA AMBIENTAL, ENGENHARIA DE MINAS e outros",
+    "oft": "FIS",
+    "id": "TB3",
+    "tipo": "Teó.",
+    "vagas": 56,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Lucas Lages Wardil"
+    ]
+  },
+  {
+    "codigo": "FIS065",
+    "titulo": "FUNDAMENTOS DE MECANICA",
+    "ch": 60,
+    "demandantes": "QUÍMICA, ENGENHARIA AMBIENTAL, ENGENHARIA DE MINAS e outros",
+    "oft": "FIS",
+    "id": "TB4",
+    "tipo": "Teó.",
+    "vagas": 61,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Pedro Henrique Morais",
+      "Andrade"
+    ]
+  },
+  {
+    "codigo": "FIS065",
+    "titulo": "FUNDAMENTOS DE MECANICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA AMBIENTAL, ENGENHARIA CIVIL, ENGENHARIA DE CONTROLE E AUTOMAÇÃO e outros",
+    "oft": "FIS",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "08:00",
+        "fim": "10:00"
+      }
+    ],
+    "professores": [
+      "Luiz Paulo Ribeiro Vaz"
+    ]
+  },
+  {
+    "codigo": "FIS065",
+    "titulo": "FUNDAMENTOS DE MECANICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA MECÂNICA, ENGENHARIA METALÚRGICA e outros",
+    "oft": "FIS",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "10:00",
+        "fim": "12:00"
+      }
+    ],
+    "professores": [
+      "Luiz Paulo Ribeiro Vaz"
+    ]
+  },
+  {
+    "codigo": "FIS065",
+    "titulo": "FUNDAMENTOS DE MECANICA",
+    "ch": 60,
+    "demandantes": "TRONCO COMUM EM COMPUTAÇÃO, ENGENHARIA AEROESPACIAL, ENGENHARIA AMBIENTAL e outros",
+    "oft": "FIS",
+    "id": "TOL3",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "13:00",
+        "fim": "15:00"
+      }
+    ],
+    "professores": [
+      "Luiz Paulo Ribeiro Vaz"
+    ]
+  },
+  {
+    "codigo": "FIS065",
+    "titulo": "FUNDAMENTOS DE MECANICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA MECÂNICA, ENGENHARIA METALÚRGICA, ENGENHARIA QUÍMICA e outros",
+    "oft": "FIS",
+    "id": "TOL4",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "15:00",
+        "fim": "17:00"
+      }
+    ],
+    "professores": [
+      "Luiz Paulo Ribeiro Vaz"
+    ]
+  },
+  {
+    "codigo": "FIS069",
+    "titulo": "FUNDAMENTOS DE ELETROMAGNETISMO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE MINAS, ENGENHARIA DE PRODUÇÃO, ENGENHARIA ELÉTRICA",
+    "oft": "FIS",
+    "id": "TB1",
+    "tipo": "Teó.",
+    "vagas": 61,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Daniel Cunha Elias"
+    ]
+  },
+  {
+    "codigo": "FIS069",
+    "titulo": "FUNDAMENTOS DE ELETROMAGNETISMO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE MINAS, ENGENHARIA DE PRODUÇÃO, ENGENHARIA ELÉTRICA",
+    "oft": "FIS",
+    "id": "TB2",
+    "tipo": "Teó.",
+    "vagas": 60,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Myriano Henriques De",
+      "Oliveira Junior"
+    ]
+  },
+  {
+    "codigo": "FIS069",
+    "titulo": "FUNDAMENTOS DE ELETROMAGNETISMO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA MECÂNICA, ENGENHARIA METALÚRGICA e outros",
+    "oft": "FIS",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 70,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "08:00",
+        "fim": "10:00"
+      }
+    ],
+    "professores": [
+      "Rodrigo Gribel Lacerda"
+    ]
+  },
+  {
+    "codigo": "FIS069",
+    "titulo": "FUNDAMENTOS DE ELETROMAGNETISMO",
+    "ch": 60,
+    "demandantes": "ENGENHARIA QUÍMICA, FÍSICA, GEOLOGIA e outros",
+    "oft": "FIS",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "10:00",
+        "fim": "12:00"
+      }
+    ],
+    "professores": [
+      "Rodrigo Gribel Lacerda"
+    ]
+  },
+  {
+    "codigo": "FIS069",
+    "titulo": "FUNDAMENTOS DE ELETROMAGNETISMO",
+    "ch": 60,
+    "demandantes": "QUÍMICA TECNOLÓGICA, ENGENHARIA AEROESPACIAL, ENGENHARIA AMBIENTAL e outros",
+    "oft": "FIS",
+    "id": "TOL3",
+    "tipo": "Teó.",
+    "vagas": 46,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "13:00",
+        "fim": "15:00"
+      }
+    ],
+    "professores": [
+      "Rodrigo Gribel Lacerda"
+    ]
+  },
+  {
+    "codigo": "FIS069",
+    "titulo": "FUNDAMENTOS DE ELETROMAGNETISMO",
+    "ch": 60,
+    "demandantes": "QUÍMICA, QUÍMICA TECNOLÓGICA, ENGENHARIA AEROESPACIAL e outros",
+    "oft": "FIS",
+    "id": "TOL4",
+    "tipo": "Teó.",
+    "vagas": 34,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "15:00",
+        "fim": "17:00"
+      }
+    ],
+    "professores": [
+      "Rodrigo Gribel Lacerda"
+    ]
+  },
+  {
+    "codigo": "FIS086",
+    "titulo": "FUNDAMENTOS DE OSCILAÇÕES, ONDAS E ÓPTICA",
+    "ch": 60,
+    "demandantes": "MATEMÁTICA, ENGENHARIA ELÉTRICA, FÍSICA",
+    "oft": "FIS",
+    "id": "TM1",
+    "tipo": "Teó.",
+    "vagas": 55,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "13:00",
+        "fim": "14:40"
+      },
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Ana Maria De Paula"
+    ]
+  },
+  {
+    "codigo": "FIS086",
+    "titulo": "FUNDAMENTOS DE OSCILAÇÕES, ONDAS E ÓPTICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, FÍSICA, MATEMÁTICA",
+    "oft": "FIS",
+    "id": "TM2",
+    "tipo": "Teó.",
+    "vagas": 55,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:00",
+        "fim": "14:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Gabriel Armando Pellegatti",
+      "Franco"
+    ]
+  },
+  {
+    "codigo": "FIS086",
+    "titulo": "FUNDAMENTOS DE OSCILAÇÕES, ONDAS E ÓPTICA",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE MINAS, ENGENHARIA ELÉTRICA e outros",
+    "oft": "FIS",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 55,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "08:00",
+        "fim": "10:00"
+      }
+    ],
+    "professores": [
+      "Wagner Jose Corradi",
+      "Barbosa"
+    ]
+  },
+  {
+    "codigo": "FIS086",
+    "titulo": "FUNDAMENTOS DE OSCILAÇÕES, ONDAS E ÓPTICA",
+    "ch": 60,
+    "demandantes": "QUÍMICA, ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE MINAS e outros",
+    "oft": "FIS",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "10:00",
+        "fim": "12:00"
+      }
+    ],
+    "professores": [
+      "Wagner Jose Corradi",
+      "Barbosa"
+    ]
+  },
+  {
+    "codigo": "FIS088",
+    "titulo": "FUNDAMENTOS DE FÍSICA QUÂNTICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA QUÍMICA, CIÊNCIA DA COMPUTAÇÃO, MATEMÁTICA COMPUTACIONAL e outros",
+    "oft": "FIS",
+    "id": "TN",
+    "tipo": "Teó.",
+    "vagas": 60,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Carlos Heitor Davila",
+      "Fonseca"
+    ]
+  },
+  {
+    "codigo": "FIS151",
+    "titulo": "FÍSICA EXPERIMENTAL BÁSICA: MECÂNICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "FIS",
+    "id": "PS3",
+    "tipo": "Prá.",
+    "vagas": 27,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Sebastiao Jose Nascimento",
+      "De Padua"
+    ]
+  },
+  {
+    "codigo": "FIS151",
+    "titulo": "FÍSICA EXPERIMENTAL BÁSICA: MECÂNICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "FIS",
+    "id": "PS4",
+    "tipo": "Prá.",
+    "vagas": 26,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Juan Carlos Gonzalez Perez"
+    ]
+  },
+  {
+    "codigo": "FIS151",
+    "titulo": "FÍSICA EXPERIMENTAL BÁSICA: MECÂNICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA MECÂNICA",
+    "oft": "FIS",
+    "id": "PU4",
+    "tipo": "Prá.",
+    "vagas": 24,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Leonardo Teixeira Neves"
+    ]
+  },
+  {
+    "codigo": "FIS152",
+    "titulo": "FUNDAMENTOS DE MECÂNICA DOS FLUIDOS E TERMODINÂMICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "FIS",
+    "id": "TN",
+    "tipo": "Teó.",
+    "vagas": 55,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Daniel Cunha Elias"
+    ]
+  },
+  {
+    "codigo": "FIS152",
+    "titulo": "FUNDAMENTOS DE MECÂNICA DOS FLUIDOS E TERMODINÂMICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE MINAS, ENGENHARIA DE PRODUÇÃO e outros",
+    "oft": "FIS",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 91,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "08:00",
+        "fim": "10:00"
+      }
+    ],
+    "professores": [
+      "Wagner Jose Corradi",
+      "Barbosa"
+    ]
+  },
+  {
+    "codigo": "FIS152",
+    "titulo": "FUNDAMENTOS DE MECÂNICA DOS FLUIDOS E TERMODINÂMICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA DE MINAS, ENGENHARIA DE PRODUÇÃO, ENGENHARIA ELÉTRICA e outros",
+    "oft": "FIS",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "10:00",
+        "fim": "12:00"
+      }
+    ],
+    "professores": [
+      "Wagner Jose Corradi",
+      "Barbosa"
+    ]
+  },
+  {
+    "codigo": "FIS152",
+    "titulo": "FUNDAMENTOS DE MECÂNICA DOS FLUIDOS E TERMODINÂMICA",
+    "ch": 30,
+    "demandantes": "FÍSICA, GEOLOGIA, MATEMÁTICA COMPUTACIONAL e outros",
+    "oft": "FIS",
+    "id": "TOL3",
+    "tipo": "Teó.",
+    "vagas": 28,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "13:00",
+        "fim": "15:00"
+      }
+    ],
+    "professores": [
+      "Wagner Jose Corradi",
+      "Barbosa"
+    ]
+  },
+  {
+    "codigo": "FIS152",
+    "titulo": "FUNDAMENTOS DE MECÂNICA DOS FLUIDOS E TERMODINÂMICA",
+    "ch": 30,
+    "demandantes": "MATEMÁTICA COMPUTACIONAL, QUÍMICA, QUÍMICA TECNOLÓGICA e outros",
+    "oft": "FIS",
+    "id": "TOL4",
+    "tipo": "Teó.",
+    "vagas": 26,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "15:00",
+        "fim": "17:00"
+      }
+    ],
+    "professores": [
+      "Wagner Jose Corradi",
+      "Barbosa"
+    ]
+  },
+  {
+    "codigo": "FIS153",
+    "titulo": "FÍSICA EXPERIMENTAL BÁSICA: ELETROMAGNETISMO",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA DE MINAS",
+    "oft": "FIS",
+    "id": "PT3",
+    "tipo": "Prá.",
+    "vagas": 24,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Gustavo De Almeida",
+      "Magalhaes Safar"
+    ]
+  },
+  {
+    "codigo": "FIS153",
+    "titulo": "FÍSICA EXPERIMENTAL BÁSICA: ELETROMAGNETISMO",
+    "ch": 30,
+    "demandantes": "ENGENHARIA DE MINAS, ENGENHARIA ELÉTRICA",
+    "oft": "FIS",
+    "id": "PT4",
+    "tipo": "Prá.",
+    "vagas": 24,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Mauricio Veloso Brant",
+      "Pinheiro"
+    ]
+  },
+  {
+    "codigo": "FIS153",
+    "titulo": "FÍSICA EXPERIMENTAL BÁSICA: ELETROMAGNETISMO",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "FIS",
+    "id": "PU3",
+    "tipo": "Prá.",
+    "vagas": 24,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Karla Balzuweit"
+    ]
+  },
+  {
+    "codigo": "FIS153",
+    "titulo": "FÍSICA EXPERIMENTAL BÁSICA: ELETROMAGNETISMO",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "FIS",
+    "id": "PU4",
+    "tipo": "Prá.",
+    "vagas": 24,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Gustavo De Almeida",
+      "Magalhaes Safar"
+    ]
+  },
+  {
+    "codigo": "FIS155",
+    "titulo": "FÍSICA EXPERIMENTAL BÁSICA - ONDAS E ÓPTICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA, GEOLOGIA",
+    "oft": "FIS",
+    "id": "PR5",
+    "tipo": "Prá.",
+    "vagas": 18,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Joao Francisco Coelho Dos",
+      "Santos Junior"
+    ]
+  },
+  {
+    "codigo": "FIS155",
+    "titulo": "FÍSICA EXPERIMENTAL BÁSICA - ONDAS E ÓPTICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "FIS",
+    "id": "PU3",
+    "tipo": "Prá.",
+    "vagas": 18,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Karla Balzuweit"
+    ]
+  },
+  {
+    "codigo": "FIS155",
+    "titulo": "FÍSICA EXPERIMENTAL BÁSICA - ONDAS E ÓPTICA",
+    "ch": 30,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "FIS",
+    "id": "PU4",
+    "tipo": "Prá.",
+    "vagas": 18,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Eduardo De Campos",
+      "Valadares"
+    ]
+  },
+  {
+    "codigo": "HIS039",
+    "titulo": "INTRODUÇÃO A HISTÓRIA DA CULTURA",
+    "ch": 60,
+    "demandantes": "DESIGN, RELAÇÕES PÚBLICAS, ENGENHARIA CIVIL e outros",
+    "oft": "HIS",
+    "id": "TZ",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "13:30",
+        "fim": "17:10"
+      }
+    ],
+    "professores": [
+      "Adriana Romeiro"
+    ]
+  },
+  {
+    "codigo": "HIS239",
+    "titulo": "TOPICOS EM HISTORIA DA CIENCIA - Introdução à Historiografia da Ciência",
+    "ch": 60,
+    "demandantes": "HISTÓRIA, ENGENHARIA CIVIL, ENGENHARIA ELÉTRICA",
+    "oft": "HIS",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:30",
+        "fim": "17:10"
+      }
+    ],
+    "professores": [
+      "Mauro Lucio Leitao Conde"
+    ]
+  },
+  {
+    "codigo": "LET223",
+    "titulo": "FUNDAMENTOS DE LIBRAS",
+    "ch": 60,
+    "demandantes": "TRONCO COMUM EM METALURGIA E MATERIAIS, AGRONOMIA, AQUACULTURA e outros",
+    "oft": "FALE",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 999,
+    "horarios": [],
+    "professores": [
+      "Rodrigo Augusto Ferreira"
+    ]
+  },
+  {
+    "codigo": "LET223",
+    "titulo": "FUNDAMENTOS DE LIBRAS",
+    "ch": 60,
+    "demandantes": "TRONCO COMUM EM METALURGIA E MATERIAIS, AGRONOMIA, AQUACULTURA e outros",
+    "oft": "FALE",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 997,
+    "horarios": [],
+    "professores": [
+      "Rodrigo Augusto Ferreira"
+    ]
+  },
+  {
+    "codigo": "LET223",
+    "titulo": "FUNDAMENTOS DE LIBRAS",
+    "ch": 60,
+    "demandantes": "TRONCO COMUM EM METALURGIA E MATERIAIS, AGRONOMIA, AQUACULTURA e outros",
+    "oft": "FALE",
+    "id": "TOL3",
+    "tipo": "Teó.",
+    "vagas": 499,
+    "horarios": [],
+    "professores": [
+      "Rodrigo Augusto Ferreira"
+    ]
+  },
+  {
+    "codigo": "LET223",
+    "titulo": "FUNDAMENTOS DE LIBRAS",
+    "ch": 60,
+    "demandantes": "TRONCO COMUM EM METALURGIA E MATERIAIS, AGRONOMIA, AQUACULTURA e outros",
+    "oft": "FALE",
+    "id": "TOL4",
+    "tipo": "Teó.",
+    "vagas": 998,
+    "horarios": [],
+    "professores": [
+      "Warley Martins Dos Santos"
+    ]
+  },
+  {
+    "codigo": "LET223",
+    "titulo": "FUNDAMENTOS DE LIBRAS",
+    "ch": 60,
+    "demandantes": "TRONCO COMUM EM METALURGIA E MATERIAIS, AGRONOMIA, AQUACULTURA e outros",
+    "oft": "FALE",
+    "id": "TOL5",
+    "tipo": "Teó.",
+    "vagas": 997,
+    "horarios": [],
+    "professores": [
+      "Warley Martins Dos Santos"
+    ]
+  },
+  {
+    "codigo": "LET223",
+    "titulo": "FUNDAMENTOS DE LIBRAS",
+    "ch": 60,
+    "demandantes": "TRONCO COMUM EM METALURGIA E MATERIAIS, AGRONOMIA, AQUACULTURA e outros",
+    "oft": "FALE",
+    "id": "TOL6",
+    "tipo": "Teó.",
+    "vagas": 499,
+    "horarios": [],
+    "professores": [
+      "Warley Martins Dos Santos"
+    ]
+  },
+  {
+    "codigo": "MAT001",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL I",
+    "ch": 90,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "MAT",
+    "id": "TA2",
+    "tipo": "Teó.",
+    "vagas": 64,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Seg",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Rogerio Santos Mol"
+    ]
+  },
+  {
+    "codigo": "MAT001",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL I",
+    "ch": 90,
+    "demandantes": "SISTEMAS DE INFORMAÇÃO, CIÊNCIAS ECONÔMICAS, CONTROLADORIA E FINANÇAS e outros",
+    "oft": "MAT",
+    "id": "TD1",
+    "tipo": "Teó.",
+    "vagas": 62,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Sex",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Raphael Campos Drumond"
+    ]
+  },
+  {
+    "codigo": "MAT001",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL I",
+    "ch": 90,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TD2",
+    "tipo": "Teó.",
+    "vagas": 62,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Sex",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "John William Macquarrie"
+    ]
+  },
+  {
+    "codigo": "MAT001",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL I",
+    "ch": 90,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 71,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Luccas Cassimiro Campos",
+      "Raphael Campos Drumond",
+      "Ricardo Hiroshi Caldeira",
+      "Takahashi"
+    ]
+  },
+  {
+    "codigo": "MAT001",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL I",
+    "ch": 90,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 70,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "17:00",
+        "fim": "18:40"
+      }
+    ],
+    "professores": [
+      "Luccas Cassimiro Campos",
+      "Raphael Campos Drumond",
+      "Ricardo Hiroshi Caldeira",
+      "Takahashi"
+    ]
+  },
+  {
+    "codigo": "MAT001",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL I",
+    "ch": 90,
+    "demandantes": "ENGENHARIA CIVIL, ENGENHARIA DE COMPUTAÇÃO, ENGENHARIA DE CONTROLE E AUTOMAÇÃO e outros",
+    "oft": "MAT",
+    "id": "TOL3",
+    "tipo": "Teó.",
+    "vagas": 70,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Luccas Cassimiro Campos",
+      "Raphael Campos Drumond",
+      "Ricardo Hiroshi Caldeira",
+      "Takahashi"
+    ]
+  },
+  {
+    "codigo": "MAT001",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL I",
+    "ch": 90,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TOL4",
+    "tipo": "Teó.",
+    "vagas": 70,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "17:00",
+        "fim": "18:40"
+      }
+    ],
+    "professores": [
+      "Luccas Cassimiro Campos",
+      "Raphael Campos Drumond",
+      "Ricardo Hiroshi Caldeira",
+      "Takahashi"
+    ]
+  },
+  {
+    "codigo": "MAT002",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL III",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE MATERIAIS, ENGENHARIA DE PRODUÇÃO, ENGENHARIA ELÉTRICA e outros",
+    "oft": "MAT",
+    "id": "TA1",
+    "tipo": "Teó.",
+    "vagas": 57,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Gilcione Nonato Costa"
+    ]
+  },
+  {
+    "codigo": "MAT002",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL III",
+    "ch": 60,
+    "demandantes": "TRONCO COMUM EM METALURGIA E MATERIAIS, ENGENHARIA DE MATERIAIS, ENGENHARIA DE PRODUÇÃO e outros",
+    "oft": "MAT",
+    "id": "TA2",
+    "tipo": "Teó.",
+    "vagas": 58,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Hamilton Prado Bueno"
+    ]
+  },
+  {
+    "codigo": "MAT002",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL III",
+    "ch": 60,
+    "demandantes": "ESTATÍSTICA, FÍSICA, MATEMÁTICA e outros",
+    "oft": "MAT",
+    "id": "TD",
+    "tipo": "Teó.",
+    "vagas": 57,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Vinicius Pinheiro Bento"
+    ]
+  },
+  {
+    "codigo": "MAT002",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL III",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 75,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Gustavo Barbagallo De",
+      "Oliveira",
+      "Elizaveta Vishnyakova"
+    ]
+  },
+  {
+    "codigo": "MAT002",
+    "titulo": "CALCULO DIFERENCIAL E INTEGRAL III",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 75,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Gustavo Barbagallo De",
+      "Oliveira",
+      "Elizaveta Vishnyakova"
+    ]
+  },
+  {
+    "codigo": "MAT015",
+    "titulo": "EQUAÇÕES DIFERENCIAIS A",
+    "ch": 60,
+    "demandantes": "ENGENHARIA AEROESPACIAL, ENGENHARIA ELÉTRICA, ESTATÍSTICA",
+    "oft": "MAT",
+    "id": "TA1",
+    "tipo": "Teó.",
+    "vagas": 68,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Helder Candido Rodrigues"
+    ]
+  },
+  {
+    "codigo": "MAT015",
+    "titulo": "EQUAÇÕES DIFERENCIAIS A",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE MINAS, ENGENHARIA DE PRODUÇÃO e outros",
+    "oft": "MAT",
+    "id": "TD1",
+    "tipo": "Teó.",
+    "vagas": 65,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Renato Vidal Da Silva",
+      "Martins"
+    ]
+  },
+  {
+    "codigo": "MAT015",
+    "titulo": "EQUAÇÕES DIFERENCIAIS A",
+    "ch": 60,
+    "demandantes": "ENGENHARIA CIVIL, ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE MINAS e outros",
+    "oft": "MAT",
+    "id": "TD2",
+    "tipo": "Teó.",
+    "vagas": 59,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Renzo Scarpelli Cabral De",
+      "Braganca"
+    ]
+  },
+  {
+    "codigo": "MAT015",
+    "titulo": "EQUAÇÕES DIFERENCIAIS A",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 75,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Jussara De Matos Moreira",
+      "Gustavo Barbagallo De",
+      "Oliveira"
+    ]
+  },
+  {
+    "codigo": "MAT015",
+    "titulo": "EQUAÇÕES DIFERENCIAIS A",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 75,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "13:00",
+        "fim": "14:40"
+      }
+    ],
+    "professores": [
+      "Jussara De Matos Moreira",
+      "Gustavo Barbagallo De",
+      "Oliveira"
+    ]
+  },
+  {
+    "codigo": "MAT016",
+    "titulo": "EQUAÇÕES DIFERENCIAIS B",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "MAT",
+    "id": "TB",
+    "tipo": "Teó.",
+    "vagas": 62,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Ronaldo Brasileiro",
+      "Assuncao"
+    ]
+  },
+  {
+    "codigo": "MAT038",
+    "titulo": "GEOMETRIA ANALITICA E ALGEBRA LINEAR",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE PRODUÇÃO, ENGENHARIA ELÉTRICA, AQUACULTURA e outros",
+    "oft": "MAT",
+    "id": "TB1",
+    "tipo": "Teó.",
+    "vagas": 60,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Pablo Daniel Carrasco",
+      "Correa"
+    ]
+  },
+  {
+    "codigo": "MAT038",
+    "titulo": "GEOMETRIA ANALITICA E ALGEBRA LINEAR",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, AQUACULTURA, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TB2",
+    "tipo": "Teó.",
+    "vagas": 61,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "09:25",
+        "fim": "11:05"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "09:25",
+        "fim": "11:05"
+      }
+    ],
+    "professores": [
+      "Daniela Alves De Oliveira"
+    ]
+  },
+  {
+    "codigo": "MAT038",
+    "titulo": "GEOMETRIA ANALITICA E ALGEBRA LINEAR",
+    "ch": 60,
+    "demandantes": "ENGENHARIA CIVIL, CIÊNCIAS ATUARIAIS, ENGENHARIA DE COMPUTAÇÃO e outros",
+    "oft": "MAT",
+    "id": "TD1",
+    "tipo": "Teó.",
+    "vagas": 60,
+    "horarios": [
+      {
+        "dia": "Qui",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Ter",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Armando Gil Magalhaes",
+      "Neves"
+    ]
+  },
+  {
+    "codigo": "MAT038",
+    "titulo": "GEOMETRIA ANALITICA E ALGEBRA LINEAR",
+    "ch": 60,
+    "demandantes": "GEOLOGIA, ENGENHARIA DE MINAS, MATEMÁTICA COMPUTACIONAL e outros",
+    "oft": "MAT",
+    "id": "TD2",
+    "tipo": "Teó.",
+    "vagas": 60,
+    "horarios": [
+      {
+        "dia": "Ter",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Qui",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Larissa Mariane Dos Reis"
+    ]
+  },
+  {
+    "codigo": "MAT038",
+    "titulo": "GEOMETRIA ANALITICA E ALGEBRA LINEAR",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE MATERIAIS, ENGENHARIA DE MINAS e outros",
+    "oft": "MAT",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 75,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Carmen Rosa Giraldo",
+      "Vergara",
+      "Fabio Enrique Brochero",
+      "Martinez"
+    ]
+  },
+  {
+    "codigo": "MAT038",
+    "titulo": "GEOMETRIA ANALITICA E ALGEBRA LINEAR",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO, ENGENHARIA DE MATERIAIS, ENGENHARIA DE MINAS e outros",
+    "oft": "MAT",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 75,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "17:00",
+        "fim": "18:40"
+      }
+    ],
+    "professores": [
+      "Carmen Rosa Giraldo",
+      "Vergara",
+      "Fabio Enrique Brochero",
+      "Martinez"
+    ]
+  },
+  {
+    "codigo": "MAT038",
+    "titulo": "GEOMETRIA ANALITICA E ALGEBRA LINEAR",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE PRODUÇÃO, ENGENHARIA DE SISTEMAS, ENGENHARIA ELÉTRICA e outros",
+    "oft": "MAT",
+    "id": "TOL3",
+    "tipo": "Teó.",
+    "vagas": 71,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Carmen Rosa Giraldo",
+      "Vergara",
+      "Fabio Enrique Brochero",
+      "Martinez"
+    ]
+  },
+  {
+    "codigo": "MAT038",
+    "titulo": "GEOMETRIA ANALITICA E ALGEBRA LINEAR",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE PRODUÇÃO, ENGENHARIA DE SISTEMAS, ENGENHARIA ELÉTRICA e outros",
+    "oft": "MAT",
+    "id": "TOL4",
+    "tipo": "Teó.",
+    "vagas": 72,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "17:00",
+        "fim": "18:40"
+      }
+    ],
+    "professores": [
+      "Carmen Rosa Giraldo",
+      "Vergara",
+      "Fabio Enrique Brochero",
+      "Martinez"
+    ]
+  },
+  {
+    "codigo": "MAT039",
+    "titulo": "CÁLCULO DIFERENCIAL E INTEGRAL II",
+    "ch": 60,
+    "demandantes": "ENGENHARIA AMBIENTAL, ENGENHARIA DE PRODUÇÃO, ENGENHARIA ELÉTRICA",
+    "oft": "MAT",
+    "id": "TA1",
+    "tipo": "Teó.",
+    "vagas": 61,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Marcos Da Silva",
+      "Montenegro"
+    ]
+  },
+  {
+    "codigo": "MAT039",
+    "titulo": "CÁLCULO DIFERENCIAL E INTEGRAL II",
+    "ch": 60,
+    "demandantes": "ENGENHARIA ELÉTRICA, ENGENHARIA AMBIENTAL, ENGENHARIA DE PRODUÇÃO",
+    "oft": "MAT",
+    "id": "TA2",
+    "tipo": "Teó.",
+    "vagas": 60,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Fernanda Helen Moreira",
+      "Baeta"
+    ]
+  },
+  {
+    "codigo": "MAT039",
+    "titulo": "CÁLCULO DIFERENCIAL E INTEGRAL II",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, FÍSICA e outros",
+    "oft": "MAT",
+    "id": "TD1",
+    "tipo": "Teó.",
+    "vagas": 57,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Marcos Da Silva",
+      "Montenegro"
+    ]
+  },
+  {
+    "codigo": "MAT039",
+    "titulo": "CÁLCULO DIFERENCIAL E INTEGRAL II",
+    "ch": 60,
+    "demandantes": "MATEMÁTICA COMPUTACIONAL, SISTEMAS DE INFORMAÇÃO, ENGENHARIA AEROESPACIAL e outros",
+    "oft": "MAT",
+    "id": "TD2",
+    "tipo": "Teó.",
+    "vagas": 63,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "11:10",
+        "fim": "12:50"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "11:10",
+        "fim": "12:50"
+      }
+    ],
+    "professores": [
+      "Alejandro Camilo Vanegas",
+      "Obregon"
+    ]
+  },
+  {
+    "codigo": "MAT039",
+    "titulo": "CÁLCULO DIFERENCIAL E INTEGRAL II",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 74,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Aldo Procacci",
+      "Gustavo Barbagallo De",
+      "Oliveira"
+    ]
+  },
+  {
+    "codigo": "MAT039",
+    "titulo": "CÁLCULO DIFERENCIAL E INTEGRAL II",
+    "ch": 60,
+    "demandantes": "CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS, CIÊNCIAS ATUARIAIS e outros",
+    "oft": "MAT",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 75,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "14:55",
+        "fim": "16:35"
+      }
+    ],
+    "professores": [
+      "Aldo Procacci",
+      "Gustavo Barbagallo De",
+      "Oliveira"
+    ]
+  },
+  {
+    "codigo": "SOA048",
+    "titulo": "FUNDAMENTOS DE ANALISE SOCIOLOGICA",
+    "ch": 60,
+    "demandantes": "GEOLOGIA, ANTROPOLOGIA, TRONCO COMUM EM ANTROPOLOGIA E ARQUEOLOGIA e outros",
+    "oft": "DSO",
+    "id": "TG",
+    "tipo": "Teó.",
+    "vagas": 50,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "07:30",
+        "fim": "09:10"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "07:30",
+        "fim": "09:10"
+      }
+    ],
+    "professores": [
+      "Claudio Santiago Dias",
+      "Junior"
+    ]
+  },
+  {
+    "codigo": "SOA048",
+    "titulo": "FUNDAMENTOS DE ANALISE SOCIOLOGICA",
+    "ch": 60,
+    "demandantes": "GEOLOGIA, ANTROPOLOGIA, TRONCO COMUM EM ANTROPOLOGIA E ARQUEOLOGIA e outros",
+    "oft": "DSO",
+    "id": "TQ",
+    "tipo": "Teó.",
+    "vagas": 45,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "19:00",
+        "fim": "20:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": [
+      "Rafael Cerqueira Pinheiro"
+    ]
+  },
+  {
+    "codigo": "SOA048",
+    "titulo": "FUNDAMENTOS DE ANALISE SOCIOLOGICA",
+    "ch": 60,
+    "demandantes": "ANTROPOLOGIA, TRONCO COMUM EM ANTROPOLOGIA E ARQUEOLOGIA, ADMINISTRAÇÃO e outros",
+    "oft": "DSO",
+    "id": "TR",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "19:00",
+        "fim": "22:30"
+      }
+    ],
+    "professores": [
+      "Juri Castelfranchi"
+    ]
+  },
+  {
+    "codigo": "SOA050",
+    "titulo": "MODERNIDADE E MUDANCA SOCIAL",
+    "ch": 60,
+    "demandantes": "CIÊNCIAS DO ESTADO, RELAÇÕES PÚBLICAS, TURISMO e outros",
+    "oft": "DSO",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "13:30",
+        "fim": "17:10"
+      }
+    ],
+    "professores": [
+      "Elaine Meire Vilela"
+    ]
+  },
+  {
+    "codigo": "SOA050",
+    "titulo": "MODERNIDADE E MUDANCA SOCIAL",
+    "ch": 60,
+    "demandantes": "CIÊNCIAS DO ESTADO, RELAÇÕES PÚBLICAS, TURISMO e outros",
+    "oft": "DSO",
+    "id": "TH",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Qua",
+        "inicio": "09:30",
+        "fim": "11:10"
+      },
+      {
+        "dia": "Seg",
+        "inicio": "09:30",
+        "fim": "11:10"
+      }
+    ],
+    "professores": [
+      "Claudio Santiago Dias",
+      "Junior"
+    ]
+  },
+  {
+    "codigo": "SOA050",
+    "titulo": "MODERNIDADE E MUDANCA SOCIAL",
+    "ch": 60,
+    "demandantes": "CIÊNCIAS DO ESTADO, RELAÇÕES PÚBLICAS, TURISMO e outros",
+    "oft": "DSO",
+    "id": "TR",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Seg",
+        "inicio": "19:00",
+        "fim": "20:40"
+      },
+      {
+        "dia": "Qua",
+        "inicio": "19:00",
+        "fim": "20:40"
+      }
+    ],
+    "professores": [
+      "Luana Hordones Chaves"
+    ]
+  },
+  {
+    "codigo": "SOA050",
+    "titulo": "MODERNIDADE E MUDANCA SOCIAL",
+    "ch": 60,
+    "demandantes": "TURISMO, ENGENHARIA CIVIL, ENGENHARIA DE CONTROLE E AUTOMAÇÃO e outros",
+    "oft": "DSO",
+    "id": "TT",
+    "tipo": "Teó.",
+    "vagas": 40,
+    "horarios": [
+      {
+        "dia": "Sex",
+        "inicio": "07:30",
+        "fim": "11:10"
+      }
+    ],
+    "professores": [
+      "Eugenia Doria Viana",
+      "Cerqueira",
+      "Luana Hordones Chaves"
+    ]
+  },
+  {
+    "codigo": "UNI001",
+    "titulo": "INGLÊS INSTRUMENTAL I",
+    "ch": 60,
+    "demandantes": "LICENCIATURA EM EDUCAÇÃO DO CAMPO, PEDAGOGIA, PSICOLOGIA e outros",
+    "oft": "FALE",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 999,
+    "horarios": [],
+    "professores": [
+      "Ronaldo Correa Gomes",
+      "Junior"
+    ]
+  },
+  {
+    "codigo": "UNI001",
+    "titulo": "INGLÊS INSTRUMENTAL I",
+    "ch": 60,
+    "demandantes": "AGRONOMIA, AQUACULTURA, ENGENHARIA AGRÍCOLA E AMBIENTAL e outros",
+    "oft": "FALE",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 999,
+    "horarios": [],
+    "professores": [
+      "Luciana De Oliveira Silva"
+    ]
+  },
+  {
+    "codigo": "UNI001",
+    "titulo": "INGLÊS INSTRUMENTAL I",
+    "ch": 60,
+    "demandantes": "TERAPIA OCUPACIONAL, CIÊNCIA DA COMPUTAÇÃO, CIÊNCIA DE DADOS e outros",
+    "oft": "FALE",
+    "id": "TOL3",
+    "tipo": "Teó.",
+    "vagas": 999,
+    "horarios": [],
+    "professores": [
+      "Luciana De Oliveira Silva"
+    ]
+  },
+  {
+    "codigo": "UNI002",
+    "titulo": "INGLÊS INSTRUMENTAL II",
+    "ch": 60,
+    "demandantes": "AGRONOMIA, AQUACULTURA, ENGENHARIA AGRÍCOLA E AMBIENTAL e outros",
+    "oft": "FALE",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 999,
+    "horarios": [],
+    "professores": [
+      "Ronaldo Correa Gomes",
+      "Junior"
+    ]
+  },
+  {
+    "codigo": "UNI002",
+    "titulo": "INGLÊS INSTRUMENTAL II",
+    "ch": 60,
+    "demandantes": "TURISMO, ENGENHARIA AEROESPACIAL, ENGENHARIA AMBIENTAL e outros",
+    "oft": "FALE",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 999,
+    "horarios": [],
+    "professores": [
+      "Junia De Carvalho Fidelis",
+      "Braga"
+    ]
+  },
+  {
+    "codigo": "UNI002",
+    "titulo": "INGLÊS INSTRUMENTAL II",
+    "ch": 60,
+    "demandantes": "BIOMEDICINA, EDUCAÇÃO FÍSICA, ENFERMAGEM e outros",
+    "oft": "FALE",
+    "id": "TOL3",
+    "tipo": "Teó.",
+    "vagas": 499,
+    "horarios": [],
+    "professores": [
+      "Luciana De Oliveira Silva"
+    ]
+  },
+  {
+    "codigo": "UNI003",
+    "titulo": "OFICINA DE LÍNGUA PORTUGUESA: LEITURA E PRODUÇÃO DE TEXTOS",
+    "ch": 60,
+    "demandantes": "AGRONOMIA, AQUACULTURA, ENGENHARIA AGRÍCOLA E AMBIENTAL e outros",
+    "oft": "FALE",
+    "id": "TOL1",
+    "tipo": "Teó.",
+    "vagas": 94,
+    "horarios": [],
+    "professores": [
+      "Luana Lopes Amaral"
+    ]
+  },
+  {
+    "codigo": "UNI003",
+    "titulo": "OFICINA DE LÍNGUA PORTUGUESA: LEITURA E PRODUÇÃO DE TEXTOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA AGRÍCOLA E AMBIENTAL, ENGENHARIA DE ALIMENTOS, ENGENHARIA FLORESTAL e outros",
+    "oft": "FALE",
+    "id": "TOL2",
+    "tipo": "Teó.",
+    "vagas": 95,
+    "horarios": [],
+    "professores": [
+      "Luana Lopes Amaral"
+    ]
+  },
+  {
+    "codigo": "UNI003",
+    "titulo": "OFICINA DE LÍNGUA PORTUGUESA: LEITURA E PRODUÇÃO DE TEXTOS",
+    "ch": 60,
+    "demandantes": "FORM. INTERCULT. PARA EDUCADORES INDÍGENAS, GEOGRAFIA, HISTÓRIA e outros",
+    "oft": "FALE",
+    "id": "TOL3",
+    "tipo": "Teó.",
+    "vagas": 94,
+    "horarios": [],
+    "professores": [
+      "Raquel Lima De Abreu Aoki"
+    ]
+  },
+  {
+    "codigo": "UNI003",
+    "titulo": "OFICINA DE LÍNGUA PORTUGUESA: LEITURA E PRODUÇÃO DE TEXTOS",
+    "ch": 60,
+    "demandantes": "ENGENHARIA DE MINAS, ENGENHARIA DE PRODUÇÃO, ENGENHARIA DE SISTEMAS e outros",
+    "oft": "FALE",
+    "id": "TOL4",
+    "tipo": "Teó.",
+    "vagas": 98,
+    "horarios": [],
+    "professores": [
+      "Raquel Lima De Abreu Aoki"
+    ]
+  },
+  {
+    "codigo": "UNI003",
+    "titulo": "OFICINA DE LÍNGUA PORTUGUESA: LEITURA E PRODUÇÃO DE TEXTOS",
+    "ch": 60,
+    "demandantes": "AGRONOMIA, AQUACULTURA, ENGENHARIA AGRÍCOLA E AMBIENTAL e outros",
+    "oft": "FALE",
+    "id": "TOL5",
+    "tipo": "Teó.",
+    "vagas": 98,
+    "horarios": [],
+    "professores": [
+      "Ana Cristina Fricke Matte"
+    ]
+  },
+  {
+    "codigo": "UNI296",
+    "titulo": "SEMINÁRIOS NO ECOSSISTEMA DE EMPREENDEDORISMO E INOVAÇÃO",
+    "ch": 15,
+    "demandantes": "ENGENHARIA ELÉTRICA",
+    "oft": "ELT",
+    "id": "TA",
+    "tipo": "Teó.",
+    "vagas": 30,
+    "horarios": [
+      {
+        "dia": "Sáb",
+        "inicio": "09:00",
+        "fim": "10:40"
+      }
+    ],
+    "professores": [
+      "Hermes Aguiar Magalhaes"
+    ]
+  }
+]
