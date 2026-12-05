@@ -242,6 +242,7 @@
         color: #475569 !important;
         font-size: 0.68rem !important;
       }
+      .header-actions,
       .notice-banner,
       .sidebar-col,
       .nav-controls,
@@ -719,7 +720,7 @@ function getInfoCurricular(codigo, titulo = "") {
 }
 
 // Lê SEMPRE de rawTurmas para não ser corrompida pelos filtros de catálogo
-function obterDisciplinaCompleta(codigo, filtrarConflitoGrade = false) {
+function obterDisciplinaCompleta(codigo, filtrarConflitoGrade = false, excluirProprioCodigo = false) {
   const hideZero = document.getElementById("hideZeroVagas")?.checked ?? true;
   const turmasCod = rawTurmas.filter(x => x.codigo === codigo && (!hideZero || x.vagas > 0));
   if (!turmasCod.length) return null;
@@ -748,7 +749,7 @@ function obterDisciplinaCompleta(codigo, filtrarConflitoGrade = false) {
 
   if (!filtrarConflitoGrade) return baseObj;
 
-  const slotsOcupados = obterSlotsOcupadosGradeAtual();
+  const slotsOcupados = obterSlotsOcupadosGradeAtual(excluirProprioCodigo ? codigo : null);
   if (!slotsOcupados.length) return baseObj;
 
   return {
@@ -804,15 +805,20 @@ document.getElementById("percursoSelect").addEventListener("change", (e) => {
   if (gradesGeradas.length) renderGradeAtual();
 });
 
-function obterSlotsOcupadosGradeAtual() {
+function obterSlotsOcupadosGradeAtual(ignorarCodigo = null) {
   if (gradesGeradas.length && gradesGeradas[gradeAtualIdx]) {
-    return gradesGeradas[gradeAtualIdx].turmas.flatMap(t => t.slotsMin || []);
+    return gradesGeradas[gradeAtualIdx].turmas
+      .filter(t => !ignorarCodigo || t.codigo !== ignorarCodigo)
+      .flatMap(t => t.slotsMin || []);
   }
   if (ultimaGradeValida && ultimaGradeValida.turmas) {
-    return ultimaGradeValida.turmas.flatMap(t => t.slotsMin || []);
+    return ultimaGradeValida.turmas
+      .filter(t => !ignorarCodigo || t.codigo !== ignorarCodigo)
+      .flatMap(t => t.slotsMin || []);
   }
   const slots = [];
   Object.keys(selecionadas).forEach(cod => {
+    if (ignorarCodigo && cod === ignorarCodigo) return;
     const d = obterDisciplinaCompleta(cod, false);
     if (!d) return;
     const cfg = selecionadas[cod];
@@ -975,7 +981,7 @@ function renderListaBusca() {
 
 function inspecionarMateria(codigo) {
   const onlyFits = document.getElementById("onlyFitsSchedule").checked;
-  const d = obterDisciplinaCompleta(codigo, onlyFits);
+  const d = obterDisciplinaCompleta(codigo, onlyFits, true);
   const panel = document.getElementById("courseDetailsPanel");
   if (!d) {
     fecharDetalhes();
@@ -1066,9 +1072,10 @@ function renderSelecionadas() {
     return;
   }
 
+  const onlyFits = document.getElementById("onlyFitsSchedule")?.checked;
   container.innerHTML = "";
   codigos.forEach((cod, idx) => {
-    const d = obterDisciplinaCompleta(cod, false);
+    const d = obterDisciplinaCompleta(cod, onlyFits, true);
     if (!d) return;
 
     const infoCurr = getInfoCurricular(d.codigo, d.titulo);
@@ -1226,7 +1233,8 @@ function imprimirGrade() {
 }
 
 function abrirModalMateria(codigo) {
-  const d = obterDisciplinaCompleta(codigo, false);
+  const onlyFits = document.getElementById("onlyFitsSchedule")?.checked;
+  const d = obterDisciplinaCompleta(codigo, onlyFits, true);
   if (!d) return;
   codigoModalAtual = codigo;
 
